@@ -1,5 +1,6 @@
 const snapshotUrl = document.querySelector('footer a[download]').getAttribute('href');
 const search = document.querySelector('#search');
+const compactSearchHint = search.placeholder;
 const status = document.querySelector('#status');
 const rows = document.querySelector('#rows');
 const pagination = document.querySelector('#pagination');
@@ -97,12 +98,13 @@ function makeRow({ id, tags, issues = [] }) {
   if (compactView) {
     for (const key of columns) {
       const cell = row.insertCell();
+      const value = tags[key] || '—';
       if (key === 'ref') {
-        osmLink.textContent = tags.ref || '—';
+        osmLink.textContent = value;
         osmLink.setAttribute('aria-label', `在 OpenStreetMap 查看关系 ${id}${tags.ref ? `（${tags.ref}）` : ''}`);
         cell.append(osmLink);
       } else {
-        cell.textContent = tags[key] || '—';
+        cell.textContent = value;
       }
       appendIssues(cell, issues.filter(issue => issue.key === key));
     }
@@ -165,8 +167,11 @@ function render() {
 function filterRelations() {
   const terms = search.value.trim().toLowerCase().split(/\s+/).filter(Boolean);
   const issueType = osmIssueFilter?.value;
-  matches = relations.filter(({ index, issues }) => terms.every(term => index.includes(term))
-    && (!issueType || issues.some(issue => issueType === 'any' || issue.type === issueType)));
+  matches = relations.filter(({ index, compactIndex, issues }) => {
+    const searchIndex = compactView ? compactIndex : index;
+    return terms.every(term => searchIndex.includes(term))
+      && (!issueType || issues.some(issue => issueType === 'any' || issue.type === issueType));
+  });
   page = 0;
   render();
 }
@@ -180,7 +185,8 @@ tableView.addEventListener('change', () => {
   compactHeading.hidden = !compactView;
   allTagsHeading.hidden = compactView;
   tagFilter.hidden = compactView || tagCheckboxes.size === 0;
-  render();
+  search.placeholder = compactView ? compactSearchHint : '名称、关系 ID 或任意标签';
+  filterRelations();
 });
 
 function sortRelations() {
@@ -240,6 +246,12 @@ async function loadSnapshot() {
       relations = validateTrainRelations(relations);
       osmIssueFilter.disabled = false;
       issueSort.disabled = false;
+    }
+    for (const relation of relations) {
+      relation.compactIndex = [
+        ...columns.map(key => relation.tags[key] || '—'),
+        ...(relation.issues ?? []).filter(issue => columns.includes(issue.key)).map(issue => issue.text),
+      ].join('\n').toLowerCase();
     }
     const timestamp = data.osm3s?.timestamp_osm_base;
     if (timestamp) {
