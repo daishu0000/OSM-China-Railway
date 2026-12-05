@@ -16,7 +16,7 @@
 
 ## 数据来源
 
-`relations.json` 通过 Overpass API 的 `maps.mail.ru` 实例获取，查询如下。
+`relations.json` 的原始数据通过 Overpass API 的 `maps.mail.ru` 实例获取，查询如下。
 
 ```overpass
 [out:json][timeout:120];
@@ -29,6 +29,8 @@ out tags;
 查询范围为大陆 31 个省级行政区，跨境线路有成员落在该区域内时也会收录。旧版 `network=中国铁路` 快照保存在本地的 Git 忽略目录 `.archive/`。
 
 `out tags` 返回关系 ID 和全部标签。网站在每次访问时读取随站点发布的同一份快照，数据时间取自响应的 `osm3s.timestamp_osm_base`。
+
+更新快照时，先参照《公开地图内容表示规范》（自然资规〔2023〕2号）第二十条和第二十一条复核线路标签及相关公开资料，再发布筛查后的 JSON。对可能涉及军事用途、监管设施或危险化学品集中储运设施的线路，复核公开展示依据，存疑的记录整条移出发布快照。`.archive/` 仅供本地保存原始数据。 [公开地图内容表示规范](https://ghzyj.gz.gov.cn/zwgk/newzcfg/ywly/content/mpost_9466245.html)
 
 数据由 [OpenStreetMap 贡献者](https://www.openstreetmap.org/copyright) 提供，采用 ODbL 授权。
 

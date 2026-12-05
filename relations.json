@@ -4200,19 +4200,6 @@
 },
 {
   "type": "relation",
-  "id": 4287575,
-  "tags": {
-    "name": "清绿线",
-    "network": "清绿铁路",
-    "note": "原为保密军用铁路，现已公开，成为军民两用。其中一部分将成为酒策铁路的一部分。",
-    "operator:wikidata": "Q200106",
-    "route": "railway",
-    "type": "route",
-    "wikidata": "Q17029376"
-  }
-},
-{
-  "type": "relation",
   "id": 4451096,
   "tags": {
     "name": "Екатеринбург — Алашкоу",
@@ -7739,15 +7726,6 @@
 },
 {
   "type": "relation",
-  "id": 8415383,
-  "tags": {
-    "name": "朱日和专线",
-    "route": "railway",
-    "type": "route"
-  }
-},
-{
-  "type": "relation",
   "id": 8415510,
   "tags": {
     "name": "中老昆万线",
@@ -8493,15 +8471,6 @@
   "id": 9603893,
   "tags": {
     "name": "梅桂营线",
-    "route": "railway",
-    "type": "route"
-  }
-},
-{
-  "type": "relation",
-  "id": 9606212,
-  "tags": {
-    "name": "乙烯专用线",
     "route": "railway",
     "type": "route"
   }
@@ -12987,16 +12956,6 @@
     "ref": "3063",
     "route": "railway",
     "to": "重庆北",
-    "type": "route"
-  }
-},
-{
-  "type": "relation",
-  "id": 11847346,
-  "tags": {
-    "name": "丰利石化专用铁路",
-    "owner": "濮阳丰利铁路运输有限公司",
-    "route": "railway",
     "type": "route"
   }
 },
@@ -19530,22 +19489,6 @@
 },
 {
   "type": "relation",
-  "id": 14736239,
-  "tags": {
-    "from": "南信号",
-    "name": "军供联络线",
-    "operator": "中国铁路",
-    "operator:en": "China Railway",
-    "operator:wikidata": "Q1073489",
-    "operator:zh": "中国铁路",
-    "ref": "1320",
-    "route": "railway",
-    "to": "小葆台",
-    "type": "route"
-  }
-},
-{
-  "type": "relation",
   "id": 14746375,
   "tags": {
     "name": "南仓城际京沪下行联络线",
@@ -22284,15 +22227,6 @@
     "name": "海青疏解线",
     "network": "中国铁路",
     "ref": "1533",
-    "route": "railway",
-    "type": "route"
-  }
-},
-{
-  "type": "relation",
-  "id": 18649938,
-  "tags": {
-    "name": "广元监狱",
     "route": "railway",
     "type": "route"
   }
@@ -30436,15 +30370,6 @@
     "ref": "6725",
     "route": "railway",
     "to": "沙堤线路所",
-    "type": "route"
-  }
-},
-{
-  "type": "relation",
-  "id": 20821927,
-  "tags": {
-    "name": "马龙军用线",
-    "route": "railway",
     "type": "route"
   }
 },
