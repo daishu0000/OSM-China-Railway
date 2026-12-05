@@ -11,7 +11,7 @@ const tagCount = document.querySelector('#tag-count');
 const tagOptions = document.querySelector('#tag-options');
 const hideMultilingual = document.querySelector('#hide-multilingual');
 const showAllTags = document.querySelector('#show-all-tags');
-const trainView = document.querySelector('#train-view');
+const tableView = document.querySelector('#table-view');
 const compactHeading = document.querySelector('#compact-heading');
 const allTagsHeading = document.querySelector('#all-tags-heading');
 const sortButtons = [...document.querySelectorAll('[data-sort-tag]')];
@@ -26,7 +26,7 @@ let page = 0;
 let multilingualNameKeys = [];
 let sortTag = 'ref';
 let sortAscending = true;
-let compactView = Boolean(trainView);
+let compactView = tableView.value === 'compact';
 
 function isMultilingualName(key) {
   if (key === 'int_name') return true;
@@ -85,7 +85,7 @@ function makeRow({ id, tags }) {
       const cell = row.insertCell();
       if (key === 'ref') {
         osmLink.textContent = tags.ref || '—';
-        osmLink.setAttribute('aria-label', tags.ref ? `在 OpenStreetMap 查看车次 ${tags.ref}` : `在 OpenStreetMap 查看关系 ${id}`);
+        osmLink.setAttribute('aria-label', `在 OpenStreetMap 查看关系 ${id}${tags.ref ? `（${tags.ref}）` : ''}`);
         cell.append(osmLink);
       } else {
         cell.textContent = tags[key] || '—';
@@ -152,8 +152,8 @@ function filterRelations() {
 
 search.addEventListener('input', filterRelations);
 
-trainView?.addEventListener('change', () => {
-  compactView = trainView.value === 'compact';
+tableView.addEventListener('change', () => {
+  compactView = tableView.value === 'compact';
   compactHeading.hidden = !compactView;
   allTagsHeading.hidden = compactView;
   tagFilter.hidden = compactView || tagCheckboxes.size === 0;
@@ -223,7 +223,7 @@ async function loadSnapshot() {
     search.disabled = false;
     setupTagFilter();
     if (sortButtons.length) {
-      trainView.disabled = false;
+      tableView.disabled = false;
       for (const button of sortButtons) button.disabled = false;
       sortRelations();
     }
