@@ -248,10 +248,7 @@ async function loadSnapshot() {
       issueSort.disabled = false;
     }
     for (const relation of relations) {
-      relation.compactIndex = [
-        ...columns.map(key => relation.tags[key] || '—'),
-        ...(relation.issues ?? []).filter(issue => columns.includes(issue.key)).map(issue => issue.text),
-      ].join('\n').toLowerCase();
+      relation.compactIndex = columns.map(key => relation.tags[key] || '—').join('\n').toLowerCase();
     }
     const timestamp = data.osm3s?.timestamp_osm_base;
     if (timestamp) {
