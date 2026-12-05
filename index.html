@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="浏览 OpenStreetMap 中 network=中国铁路 的关系及其标签。">
+  <title>国铁线路列表</title>
+  <link rel="stylesheet" href="./style.css">
+  <script src="./app.js" defer></script>
+</head>
+<body>
+  <header>
+    <div class="wrap">
+      <p class="source">OpenStreetMap 数据快照</p>
+      <h1>国铁线路列表</h1>
+      <p>查询范围 <code>network=中国铁路</code></p>
+    </div>
+  </header>
+  <main class="wrap">
+    <section aria-label="铁路关系">
+      <div class="toolbar">
+        <label for="search">搜索关系</label>
+        <input id="search" type="search" placeholder="名称、关系 ID 或任意标签" disabled>
+        <p id="status" role="status">正在读取数据快照…</p>
+      </div>
+      <details class="tag-filter" id="tag-filter" hidden>
+        <summary>标签显示 <span id="tag-count"></span></summary>
+        <div class="tag-actions">
+          <button id="hide-multilingual" type="button">隐藏多语言名称</button>
+          <button id="show-all-tags" type="button">显示全部标签</button>
+        </div>
+        <p>勾选要显示的标签。搜索仍会匹配所有标签。</p>
+        <div id="tag-options" role="group" aria-label="选择要显示的标签"></div>
+      </details>
+      <div class="table-scroll" tabindex="0" role="region" aria-label="中国铁路关系表格">
+        <table>
+          <thead>
+            <tr><th scope="col">关系 ID</th><th scope="col">名称与编号</th><th scope="col">标签</th></tr>
+          </thead>
+          <tbody id="rows"></tbody>
+        </table>
+      </div>
+      <nav id="pagination" aria-label="分页" hidden>
+        <button id="previous" type="button">上一页</button>
+        <span id="page"></span>
+        <button id="next" type="button">下一页</button>
+      </nav>
+    </section>
+    <footer>
+      <span id="snapshot"></span>
+      <a href="./relations.json" download>下载 JSON</a>
+      <a href="https://www.openstreetmap.org/copyright">© OpenStreetMap 贡献者 · ODbL</a>
+    </footer>
+  </main>
+</body>
+</html>

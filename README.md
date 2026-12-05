@@ -1,0 +1,25 @@
+# 中国铁路关系列表
+
+静态网页展示 OpenStreetMap 中所有 `network=中国铁路` 的关系。可以按关系 ID、名称或任意标签搜索，点击关系 ID 可打开对应的 OSM 页面。
+
+## 本地预览
+
+在此目录运行 `python -m http.server 8000`，打开 [本地预览](http://localhost:8000/)。
+
+## GitHub Pages
+
+将此目录中的文件提交到 GitHub 仓库。在仓库的 **Settings → Pages** 中选择 **Deploy from a branch**，再选择包含这些文件的分支和 **/ (root)** 目录。网页通过相对路径读取随站点一起发布的 `relations.json`。
+
+## 数据来源
+
+`relations.json` 通过 Overpass API 的 `maps.mail.ru` 实例获取，查询如下。
+
+```overpass
+[out:json][timeout:25];
+relation["network"="中国铁路"];
+out tags;
+```
+
+`out tags` 返回关系 ID 和全部标签。网站在每次访问时读取随站点发布的同一份快照，数据时间取自响应的 `osm3s.timestamp_osm_base`。
+
+数据由 [OpenStreetMap 贡献者](https://www.openstreetmap.org/copyright) 提供，采用 ODbL 授权。

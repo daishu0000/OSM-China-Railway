@@ -1,0 +1,4078 @@
+{
+  "version": 0.6,
+  "generator": "Overpass API 0.7.62.4 2390de5a",
+  "osm3s": {
+    "timestamp_osm_base": "2026-12-05T13:43:51Z",
+    "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
+  },
+  "elements": [
+
+{
+  "type": "relation",
+  "id": 152884,
+  "tags": {
+    "alt_name": "青藏铁路",
+    "alt_name:en": "Qingzang Line",
+    "from": "西宁西",
+    "name": "青藏线",
+    "name:bg": "Цинхай-Тибетска железница",
+    "name:bn": "ছিংহাই-তিব্বত রেলপথ",
+    "name:bo": "མཚོ་བོད་ལྕགས་ལམ།",
+    "name:cs": "Železniční trať Golmud–Lhasa",
+    "name:de": "Lhasa-Bahn",
+    "name:en": "Qinghai–Tibet Railway",
+    "name:eo": "Ĉinghaj-Tibeta fervojo",
+    "name:es": "Ferrocarril Qinghai–Tíbet",
+    "name:eu": "Qingzang trenbidea",
+    "name:fa": "خط راه‌آهن چینگهای–تبت",
+    "name:fi": "Tiibetin rata",
+    "name:fr": "Ligne ferroviaire Qing-Zang",
+    "name:gu": "ક્વિંગઝાંગ રેલ્વે",
+    "name:he": "מסילת הרכבת צ'ינגדזאנג",
+    "name:hi": "चिंगहई-तिब्बत रेलमार्ग",
+    "name:hr": "Željeznička pruga Qingzang",
+    "name:hu": "Csinghaj–Tibet-vasútvonal",
+    "name:hy": "Ցինհայ-Տիբեթ երկաթգիծ",
+    "name:id": "Jalur kereta api Qingzang",
+    "name:it": "Ferrovia del Qingzang",
+    "name:ja": "青蔵鉄道",
+    "name:ko": "칭짱 철로",
+    "name:lt": "Činghajaus-Tibeto geležinkelis",
+    "name:ml": "ചിങ്ഝാങ് റെയിൽവേ",
+    "name:mr": "छिंगघाय–तिबेट रेल्वे",
+    "name:nl": "Peking-Lhasa-spoorlijn",
+    "name:no": "Qingzangbanen",
+    "name:pl": "Kolej tybetańska",
+    "name:pt": "Ferrovia Qinghai-Tibete",
+    "name:ro": "Calea ferată Lhasa",
+    "name:ru": "Цинхай-Тибетская железная дорога",
+    "name:sh": "Željeznička pruga Qinghai–Tibet",
+    "name:sk": "Železničná trať Golmud – Lhasa",
+    "name:sl": "Železniška proga Činghaj–Tibet",
+    "name:sv": "Qingzang-järnvägen",
+    "name:th": "ทางรถไฟสายชิงไห่–ทิเบต",
+    "name:tr": "Çinghay-Tibet demiryolu",
+    "name:uk": "Цінхай-Тибетська залізниця",
+    "name:vi": "Đường sắt Thanh-Tạng",
+    "name:zh-Latn-pinyin": "qīngzàng tiělù",
+    "network": "中国铁路",
+    "operator": "中国铁路",
+    "operator:en": "China Railway",
+    "operator:wikidata": "Q1073489",
+    "operator:zh": "中国铁路",
+    "ref": "0907",
+    "route": "railway",
+    "to": "拉萨",
+    "type": "route",
+    "wikidata": "Q233754",
+    "wikipedia": "zh:青藏铁路"
+  }
+},
+{
+  "type": "relation",
+  "id": 162982,
+  "tags": {
+    "alt_name": "京九线",
+    "alt_name:de": "Jingjiu-Bahn",
+    "alt_name:en": "Beijing–Kowloon Railway;Jingjiu Line;Beijing-Jiujiang-Kowloon Railway",
+    "description": "Connects Beijing West Station to Shenzhen Station, Guangdong and Hongkong",
+    "from": "黄土坡线路所",
+    "from:wikidata": "Q7107585",
+    "name": "京九线",
+    "name:de": "Bahnstrecke Peking–Kowloon",
+    "name:en": "Jingjiu Line",
+    "name:ja": "京九線",
+    "name:ko": "징주 철로",
+    "name:nan": "Kiaⁿ-kiú-sòaⁿ",
+    "name:nan-Hant": "京九線",
+    "name:nan-Latn-pehoeji": "Kiaⁿ-kiú-sòaⁿ",
+    "name:nan-Latn-tailo": "Kiann-kiú-suànn",
+    "name:wuu": "京九线",
+    "name:yue": "京九线",
+    "name:zh": "京九线",
+    "name:zh-Hans": "京九线",
+    "name:zh-Hant": "京九線",
+    "network": "中国铁路",
+    "operator": "中国铁路",
+    "operator:en": "China Railway",
+    "operator:wikidata": "Q1073489",
+    "operator:zh": "中国铁路",
+    "ref": "0005",
+    "route": "railway",
+    "to": "东莞东",
+    "to:wikidata": "Q5295902",
+    "type": "route",
+    "wikidata": "Q1038486",
+    "wikipedia": "zh:京九铁路"
+  }
+},
+{
+  "type": "relation",
+  "id": 163022,
+  "tags": {
+    "alt_name": "京沪线",
+    "electrified": "contact_line",
+    "frequency": "50",
+    "from": "北京",
+    "gauge": "1435",
+    "name": "京沪线",
+    "name:de": "Jinghu-Bahn",
+    "name:en": "Jinghu Line",
+    "name:ja": "京滬線",
+    "name:zh": "京沪线",
+    "network": "中国铁路",
+    "operator": "中国铁路",
+    "operator:en": "China Railway",
+    "operator:wikidata": "Q1073489",
+    "operator:zh": "中国铁路",
+    "public_transport:version": "2",
+    "ref": "0002",
+    "route": "railway",
+    "to": "上海",
+    "type": "route",
+    "usage": "main",
+    "voltage": "25000",
+    "wikidata": "Q915161",
+    "wikipedia": "zh:京沪铁路"
+  }
+},
+{
+  "type": "relation",
+  "id": 163136,
+  "tags": {
+    "from": "阜阳",
+    "name": "阜淮线",
+    "name:de": "Fuhuai-Bahn",
+    "name:en": "Fuyang-Huainan Railway",
+    "network": "中国铁路",
+    "ref": "0605",
+    "route": "railway",
+    "to": "淮南",
+    "type": "route"
+  }
+},
+{
+  "type": "relation",
+  "id": 163418,
+  "tags": {
+    "description": "Lanxin railway connects Lanzhou with Ürümqi.",
+    "from": "兰州西",
+    "name": "兰新线",
+    "name:en": "Lanzhou–Xinjiang Railway",
+    "name:fr": "Ligne ferroviaire Lan-Xin",
+    "name:zh": "兰新线",
+    "name:zh-Latn-pinyin": "Lánxīn Tiělù",
+    "network": "中国铁路",
+    "operator": "中国铁路",
+    "operator:en": "China Railway",
+    "operator:wikidata": "Q1073489",
+    "operator:zh": "中国铁路",
+    "ref": "0086",
+    "route": "railway",
+    "to": "阿拉山口",
+    "type": "route",
+    "wikidata": "Q837682",
+    "wikipedia": "en:Lanzhou–Xinjiang railway"
+  }
+},
+{
+  "type": "relation",
+  "id": 163712,
+  "tags": {
+    "from": "吐鲁番",
+    "name": "南疆线",
+    "name:en": "Nanjiang Line",
+    "name:ko": "난장 선",
+    "network": "中国铁路",
+    "operator": "中国铁路",
+    "operator:en": "China Railway",
+    "operator:wikidata": "Q1073489",
+    "operator:zh": "中国铁路",
+    "route": "railway",
+    "to": "和田",
+    "type": "route"
+  }
+},
+{
+  "type": "relation",
+  "id": 192894,
+  "tags": {
+    "alt_name": "湘桂铁路",
+    "alt_name:en": "Hunan - Guangxi Railway",
+    "description": "Xianggui Railway connects Hunan and Guangxi, ending at the Friendship Pass on Guangxi's border with Vietnam",
+    "from": "衡阳",
+    "name": "湘桂线",
+    "name:en": "Xianggui Line",
+    "name:zh": "湘桂线",
+    "network": "中国铁路",
+    "operator": "中国铁路",
+    "operator:en": "China Railway",
+    "operator:wikidata": "Q1073489",
+    "operator:zh": "中国铁路",
+    "ref": "0071",
+    "route": "railway",
+    "to": "凭祥",
+    "type": "route",
+    "wikidata": "Q5942086",
+    "wikipedia": "zh:湘桂铁路"
+  }
+},
+{
+  "type": "relation",
+  "id": 193064,
+  "tags": {
+    "from": "北京丰台",
+    "name": "京广线",
+    "name:de": "Bahnstrecke Peking–Guangzhou",
+    "name:en": "Beijing–Guangzhou Railway",
+    "name:ja": "京広線",
+    "name:nan": "Kiaⁿ-kńg-soaⁿ",
+    "name:nan-Latn-pehoeji": "Kiaⁿ-kńg-soaⁿ",
+    "name:nan-Latn-tailo": "Kiann-kńg-suann",
+    "name:wuu": "京广线",
+    "name:yue": "京广线",
+    "name:zh": "京广线",
+    "name:zh-Hans": "京广线",
+    "name:zh-Hant": "京廣綫",
+    "network": "中国铁路",
+    "operator": "中国铁路",
+    "operator:en": "China Railway",
+    "operator:wikidata": "Q1073489",
+    "operator:zh": "中国铁路",
+    "ref": "0001",
+    "route": "railway",
+    "to": "广州",
+    "type": "route",
+    "wikidata": "Q2673907",
+    "wikipedia": "zh:京广铁路"
+  }
+},
+{
+  "type": "relation",
+  "id": 198494,
+  "tags": {
+    "from": "北京",
+    "name": "京哈线",
+    "name:en": "Jingha Line",
+    "network": "中国铁路",
+    "operator": "中国铁路",
+    "operator:en": "China Railway",
+    "operator:wikidata": "Q1073489",
+    "operator:zh": "中国铁路",
+    "ref": "0007",
+    "route": "railway",
+    "to": "哈尔滨",
+    "type": "route",
+    "wikidata": "Q1074605",
+    "wikipedia": "zh:京哈线"
+  }
+},
+{
+  "type": "relation",
+  "id": 284857,
+  "tags": {
+    "description:en": "Longhai railway connects Lianyungang on the Yellow Sea with Lanzhou through Jiangsu, Anhui, Henan, Shaanxi, and Gansu provinces.",
+    "from": "连云",
+    "name": "陇海线",
+    "name:de": "Longhai-Bahn",
+    "name:en": "Longhai Line",
+    "name:nan": "Liông-hái-sòaⁿ",
+    "name:nan-Hans": "陇海线",
+    "name:nan-Latn-pehoeji": "Liông-hái-sòaⁿ",
+    "name:nan-Latn-tailo": "Liông-hái-suànn",
+    "name:zh": "陇海线",
+    "network": "中国铁路",
+    "operator": "中国铁路",
+    "operator:en": "China Railway",
+    "operator:wikidata": "Q1073489",
+    "operator:zh": "中国铁路",
+    "ref": "0003",
+    "route": "railway",
+    "to": "兰州西",
+    "type": "route",
+    "wikidata": "Q634214",
+    "wikipedia": "en:Longhai railway"
+  }
+},
+{
+  "type": "relation",
+  "id": 285111,
+  "tags": {
+    "alt_name:en": "Lanzhou–Qinghai Railway",
+    "from": "河口南",
+    "name": "兰青线",
+    "network": "中国铁路",
+    "operator": "中国铁路",
+    "operator:en": "China Railway",
+    "operator:wikidata": "Q1073489",
+    "operator:zh": "中国铁路",
+    "ref": "0905",
+    "route": "railway",
+    "to": "西宁西",
+    "type": "route",
+    "wikidata": "Q6487726",
+    "wikipedia": "zh:兰青铁路"
+  }
+},
+{
+  "type": "relation",
+  "id": 300666,
+  "tags": {
+    "description": "2006年12月31日18时起，沪杭线与浙赣线、湘黔线、贵昆线合并为沪昆线。",
+    "from": "上海",
+    "name": "(原)沪杭线",
+    "name:de": "Huhang-Linie",
+    "name:en": "Shanghai-Hangzhou Railway",
+    "name:zh": "(原)沪杭线",
+    "network": "中国铁路",
+    "operator": "中国铁路",
+    "operator:en": "China Railway",
+    "operator:wikidata": "Q1073489",
+    "operator:zh": "中国铁路",
+    "route": "railway",
+    "to": "笕桥",
+    "type": "route",
+    "wikidata": "Q374995",
+    "wikipedia": "zh:沪杭铁路"
+  }
+},
+{
+  "type": "relation",
+  "id": 305475,
+  "tags": {
+    "from": "淮南",
+    "name": "淮南线",
+    "name:de": "Huainan-Bahn",
+    "name:en": "Huainan Line",
+    "network": "中国铁路",
+    "operator": "中国铁路",
+    "operator:en": "China Railway",
+    "operator:wikidata": "Q1073489",
+    "operator:zh": "中国铁路",
+    "ref": "0604",
+    "route": "railway",
+    "to": "芜湖东",
+    "type": "route"
+  }
+},
+{
+  "type": "relation",
+  "id": 356778,
+  "tags": {
+    "from": "北京南",
+    "name": "京沪高铁",
+    "name:de": "Schnellfahrstrecke Peking–Shanghai",
+    "name:en": "Jinghu High-speed Line",
+    "name:ja": "京滬高速鉄道",
+    "name:ja-Hira": "けいここうそくてつどう",
+    "name:ko": "징후 고속철도",
+    "name:zh": "京沪高铁",
+    "name:zh-Hant": "京滬高鐵",
+    "network": "中国铁路",
+    "note": "线名为京沪高铁，不是京沪高速",
+    "operator": "中国铁路",
+    "operator:en": "China Railway",
+    "operator:wikidata": "Q1073489",
+    "operator:zh": "中国铁路",
+    "ref": "3002",
+    "route": "railway",
+    "to": "上海虹桥",
+    "type": "route",
+    "wikidata": "Q913275"
+  }
+},
+{
+  "type": "relation",
+  "id": 356823,
+  "tags": {
+    "distance": "361.7",
+    "from": "青岛",
+    "name": "胶济客专线",
+    "name:cs": "Železniční trať Čching-tao – Ťi-nan",
+    "name:de": "Personenverkehrsstrecke Jinan-Qingdao",
+    "name:en": "Jiaoji Passenger Line",
+    "network": "中国铁路",
+    "operator": "中国铁路",
+    "operator:en": "China Railway",
+    "operator:wikidata": "Q1073489",
+    "operator:zh": "中国铁路",
+    "owner": "胶济铁路客运专线有限责任公司",
+    "ref": "3011",
+    "route": "railway",
+    "to": "大明湖",
+    "type": "route",
+    "via": "四方;青岛北;城阳客专场;即墨;胶州北;高密;峡山;潍坊;昌乐;青州市;临淄;淄博;周村东;章丘;五里堂线路所",
+    "wikidata": "Q747297",
+    "wikipedia": "en:Qingdao–Jinan passenger railway"
+  }
+},
+{
+  "type": "relation",
+  "id": 356828,
+  "tags": {
+    "from": "四方",
+    "name": "胶济线",
+    "name:de": "Shāndōng-Bahn",
+    "name:en": "Jiaoji Line",
+    "name:zh": "胶济线",
+    "network": "中国铁路",
+    "operator": "中国铁路",
+    "operator:en": "China Railway",
+    "operator:wikidata": "Q1073489",
+    "operator:zh": "中国铁路",
+    "ref": "0501",
+    "route": "railway",
+    "to": "济南",
+    "type": "route"
+  }
+},
+{
+  "type": "relation",
+  "id": 357739,
+  "tags": {
+    "alt_name": "沈丹铁路",
+    "fixme": "吴家屯站站内股道应该没有废弃，改造成专用线了，如果是真的，应当修改",
+    "from": "苏家屯",
+    "name": "沈丹线",
+    "name:en": "Shendan Line",
+    "name:zh": "沈丹线",
+    "network": "中国铁路",
+    "operator": "中国铁路",
+    "operator:en": "China Railway",
+    "operator:wikidata": "Q1073489",
+    "operator:zh": "中国铁路",
+    "ref": "0238",
+    "route": "railway",
+    "to": "丹东",
+    "type": "route",
+    "wikidata": "Q6422490",
+    "wikipedia": "zh:沈丹铁路"
+  }
+},
+{
+  "type": "relation",
+  "id": 408141,
+  "tags": {
+    "name": "福厦线",
+    "name:en": "Fuxia Railway (Fuzhou-Xiamen High-Speed Railway)",
+    "name:zh": "福厦线",
+    "name:zh-Hans": "福厦线",
+    "network": "中国铁路",
+    "route": "railway",
+    "type": "route",
+    "wikidata": "Q847004",
+    "wikipedia": "zh:福厦铁路"
+  }
+},
+{
+  "type": "relation",
+  "id": 408151,
+  "tags": {
+    "alt_name": "广深铁路;廣深鐵路",
+    "from": "广州",
+    "name": "广深线",
+    "name:en": "Guangshen Line",
+    "name:ja": "広深線",
+    "name:zh": "广深线",
+    "name:zh-Hans": "广深线",
+    "name:zh-Hant": "廣深綫",
+    "network": "中国铁路",
+    "ref": "0706",
+    "route": "railway",
+    "to": "深圳",
+    "type": "route",
+    "wikipedia": "zh:广深线"
+  }
+},
+{
+  "type": "relation",
+  "id": 408506,
+  "tags": {
+    "alt_name": "温福铁路",
+    "alt_name:en": "Wenzhou–Fuzhou Railway",
+    "name": "温福线",
+    "name:en": "Wenfu Line",
+    "name:fr": "Ligne Wenzhou–Fuzhou",
+    "name:zh": "温福线",
+    "network": "中国铁路",
+    "note": "as of wikipedia opened Sep. 2009; long segments maybe tunnels...",
+    "public_transport": "2",
+    "ref": "温福铁路",
+    "route": "railway",
+    "type": "route",
+    "wikidata": "Q913780",
+    "wikipedia": "en:Wenzhou–Fuzhou Railway"
+  }
+},
+{
+  "type": "relation",
+  "id": 417230,
+  "tags": {
+    "description": "Opened September 28, 2010, top speed 250 km/h",
+    "from": "宁波站",
+    "name": "甬台温铁路",
+    "name:en": "Yongtaiwen Line",
+    "name:zh": "甬台温铁路",
+    "network": "中国铁路",
+    "route": "railway",
+    "to": "瓯海站（货运站）",
+    "type": "route",
+    "via": "宁波站;奉化站;宁海站;三门县站;临海站;台州西站;台州南站（货运站）;温岭站;雁荡山站;乐清东站;乐清站;温州南站;瓯海站（货运站）"
+  }
+},
+{
+  "type": "relation",
+  "id": 1050474,
+  "tags": {
+    "alt_name:en": "North Tongpu Line",
+    "from": "大同",
+    "name": "北同蒲线",
+    "name:en": "Beitongpu Line",
+    "name:zh": "北同蒲线",
+    "network": "中国铁路",
+    "owner": "大秦铁路股份有限公司",
+    "ref": "0301",
+    "route": "railway",
+    "to": "皇后园",
+    "type": "route",
+    "wikidata": "Q5227715",
+    "wikipedia": "zh:同蒲铁路"
+  }
+},
+{
+  "type": "relation",
+  "id": 1106681,
+  "tags": {
+    "from": "包头",
+    "name": "包兰线",
+    "name:en": "Baolan Line",
+    "name:zh": "包兰线",
+    "network": "中国铁路",
+    "operator": "中国铁路",
+    "operator:en": "China Railway",
+    "operator:wikidata": "Q1073489",
+    "operator:zh": "中国铁路",
+    "ref": "0039",
+    "route": "railway",
+    "to": "兰州东",
+    "type": "route"
+  }
+},
+{
+  "type": "relation",
+  "id": 1108658,
+  "tags": {
+    "from": "北京丰台",
+    "name": "丰沙线",
+    "name:en": "Fengsha Line",
+    "name:zh": "丰沙线",
+    "network": "中国铁路",
+    "operator": "中国铁路",
+    "operator:en": "China Railway",
+    "operator:wikidata": "Q1073489",
+    "operator:zh": "中国铁路",
+    "ref": "0332",
+    "route": "railway",
+    "to": "沙城",
+    "type": "route",
+    "wikidata": "Q10876960",
+    "wikipedia": "zh:丰沙铁路"
+  }
+},
+{
+  "type": "relation",
+  "id": 1108769,
+  "tags": {
+    "from": "集宁南",
+    "name": "集二线",
+    "name:en": "Jier Railway",
+    "name:zh": "集二线",
+    "network": "中国铁路",
+    "operator": "中国铁路呼和浩特局集团有限公司",
+    "ref": "0401",
+    "route": "railway",
+    "to": "二连",
+    "type": "route",
+    "wikidata": "Q11659291",
+    "wikipedia": "zh:集二铁路"
+  }
+},
+{
+  "type": "relation",
+  "id": 1108853,
+  "tags": {
+    "alt_name:en": "Jining–Tongliao Railway",
+    "from": "贲红",
+    "name": "集通线",
+    "name:en": "Jitong Line",
+    "name:zh": "集通线",
+    "network": "中国铁路",
+    "operator": "中国铁路",
+    "operator:en": "China Railway",
+    "operator:wikidata": "Q1073489",
+    "operator:zh": "中国铁路",
+    "owner": "内蒙古集通铁路（集团）有限责任公司",
+    "ref": "0411",
+    "route": "railway",
+    "to": "通辽北",
+    "type": "route",
+    "wikidata": "Q4505440",
+    "wikipedia": "zh:集通铁路"
+  }
+},
+{
+  "type": "relation",
+  "id": 1109833,
+  "tags": {
+    "from": "七间房线路所",
+    "name": "京通线",
+    "name:en": "Jingtong Line",
+    "name:zh-Hant": "京通鐵路",
+    "network": "中国铁路",
+    "operator": "中国铁路",
+    "operator:en": "China Railway",
+    "operator:wikidata": "Q1073489",
+    "operator:zh": "中国铁路",
+    "ref": "0021",
+    "route": "railway",
+    "to": "通辽",
+    "type": "route",
+    "wikidata": "Q4881224",
+    "wikipedia": "zh:京通铁路"
+  }
+},
+{
+  "type": "relation",
+  "id": 1109887,
+  "tags": {
+    "description": "Beijing-Chengde railway from Beijing to Chengde in Hebei Province",
+    "from": "双桥",
+    "name": "京承线",
+    "name:en": "Jingcheng Line",
+    "name:zh": "京承线",
+    "network": "中国铁路",
+    "note": "don't mix Jincheng up with Jingcheng !",
+    "operator": "中国铁路",
+    "operator:en": "China Railway",
+    "operator:wikidata": "Q1073489",
+    "operator:zh": "中国铁路",
+    "ref": "0327",
+    "route": "railway",
+    "to": "承德",
+    "type": "route"
+  }
+},
+{
+  "type": "relation",
+  "id": 1474854,
+  "tags": {
+    "from": "柳沟",
+    "name": "敦煌线",
+    "name:en": "Dunhuang Railway",
+    "network": "中国铁路",
+    "operator": "中国铁路",
+    "operator:en": "China Railway",
+    "operator:wikidata": "Q1073489",
+    "operator:zh": "中国铁路",
+    "owner": "柳沟(不含)至苏干湖属敦煌铁路有限责任公司",
+    "ref": "0902",
+    "route": "railway",
+    "to": "大柴旦东",
+    "type": "route",
+    "wikidata": "Q11079377",
+    "wikipedia": "zh:敦煌铁路"
+  }
+},
+{
+  "type": "relation",
+  "id": 1531653,
+  "tags": {
+    "alt_name:en": "Yingxia Railway",
+    "description": "江西鹰潭与福建厦门之间铁路线",
+    "description:en": "Railroad between Yingtan, Jiangxi and Xiamen, Fujian",
+    "description:zh": "江西鹰潭与福建厦门之间铁路线",
+    "description:zh-Hans": "江西鹰潭与福建厦门之间铁路线",
+    "description:zh-Hant": "江西鷹潭與福建廈門之間鐵路線",
+    "from": "鹰潭",
+    "name": "鹰厦线",
+    "name:en": "Yingtan–Xiamen railway",
+    "name:nan": "Ing-Ē-suann",
+    "name:zh": "鹰厦线",
+    "name:zh-Hans": "鹰厦线",
+    "name:zh-Hant": "鷹廈線",
+    "network": "中国铁路",
+    "operator": "中国铁路",
+    "operator:en": "China Railway",
+    "operator:wikidata": "Q1073489",
+    "operator:zh": "中国铁路",
+    "ref": "0651",
+    "route": "railway",
+    "start_date": "1957-04-12",
+    "to": "厦门",
+    "type": "route",
+    "wikidata": "Q5966243",
+    "wikipedia": "zh:鹰厦铁路"
+  }
+},
+{
+  "type": "relation",
+  "id": 1573826,
+  "tags": {
+    "from": "长春北",
+    "name": "长白线",
+    "name:en": "Changbai Railway",
+    "name:zh-Latn-pinyin": "Chángbái tiĕlù",
+    "network": "中国铁路",
+    "ref": "0203",
+    "route": "railway",
+    "to": "白城",
+    "type": "route",
+    "wikidata": "Q15913234",
+    "wikipedia": "zh:长白铁路"
+  }
+},
+{
+  "type": "relation",
+  "id": 1724457,
+  "tags": {
+    "alt_name": "萧甬铁路",
+    "alt_name:en": "Xiaoshan–Ningbo Railway",
+    "description": "Double-track railroad connecting Hangzhou and Ningbo, Zhejiang.",
+    "from": "杭州南",
+    "name": "萧甬线",
+    "name:en": "Xiaoyong Railway",
+    "network": "中国铁路",
+    "operator": "中国铁路",
+    "operator:en": "China Railway",
+    "operator:wikidata": "Q1073489",
+    "operator:zh": "中国铁路",
+    "owner": "萧甬铁路有限责任公司",
+    "ref": "0636",
+    "route": "railway",
+    "to": "宁波",
+    "type": "route",
+    "wikidata": "Q5959330",
+    "wikipedia": "en:Xiaoshan–Ningbo Railway"
+  }
+},
+{
+  "type": "relation",
+  "id": 1799881,
+  "tags": {
+    "from": "兴卫村",
+    "name": "宁芜线",
+    "network": "中国铁路",
+    "ref": "0618",
+    "route": "railway",
+    "to": "火龙岗",
+    "type": "route",
+    "wikidata": "Q6963709",
+    "wikipedia": "zh:宁铜铁路"
+  }
+},
+{
+  "type": "relation",
+  "id": 1911879,
+  "tags": {
+    "from": "虢镇",
+    "name": "宝中线",
+    "name:en": "Baozhong railway",
+    "name:zh": "宝中线",
+    "network": "中国铁路",
+    "ref": "0061",
+    "route": "railway",
+    "to": "柳家庄",
+    "type": "route",
+    "wikidata": "Q10949219",
+    "wikipedia": "zh:宝中铁路"
+  }
+},
+{
+  "type": "relation",
+  "id": 1912130,
+  "tags": {
+    "alt_name": "Baoji - Chengdu Railway",
+    "alt_name:en": "Baoji Chengdu Railway",
+    "from": "宝鸡",
+    "name": "宝成线",
+    "name:en": "Baocheng Line",
+    "name:zh": "宝成线",
+    "name:zh-Latn-pinyin": "bǎochéng tiělù",
+    "network": "中国铁路",
+    "operator": "中国铁路",
+    "operator:en": "China Railway",
+    "operator:wikidata": "Q1073489",
+    "operator:zh": "中国铁路",
+    "ref": "0057",
+    "route": "railway",
+    "to": "成都",
+    "type": "route",
+    "wikidata": "Q801901",
+    "wikipedia": "zh:宝成铁路"
+  }
+},
+{
+  "type": "relation",
+  "id": 1919089,
+  "tags": {
+    "from": "梅河口",
+    "name": "梅集线",
+    "name:ja": "梅集線",
+    "name:zh": "梅集线",
+    "name:zh-Hant": "梅集線",
+    "network": "中国铁路",
+    "operator": "中国铁路",
+    "operator:en": "China Railway",
+    "operator:wikidata": "Q1073489",
+    "operator:zh": "中国铁路",
+    "ref": "0214",
+    "route": "railway",
+    "to": "集安",
+    "type": "route",
+    "via": "通化",
+    "wikidata": "Q5356452",
+    "wikipedia": "zh:梅集铁路"
+  }
+},
+{
+  "type": "relation",
+  "id": 1953373,
+  "tags": {
+    "alt_name": "焦柳铁路",
+    "alt_name:en": "Jiaoliu Railway",
+    "from": "月山",
+    "name": "焦柳线",
+    "name:en": "Jiaoliu Line",
+    "name:zh": "焦柳线",
+    "network": "中国铁路",
+    "note": "现客里表焦柳铁路拆分为焦怀铁路和怀柳铁路，二者在怀化枢纽断开",
+    "operator": "中国铁路",
+    "operator:en": "China Railway",
+    "operator:wikidata": "Q1073489",
+    "operator:zh": "中国铁路",
+    "ref": "0004",
+    "route": "railway",
+    "to": "柳州南",
+    "type": "route",
+    "wikidata": "Q6122481",
+    "wikipedia": "zh:焦柳铁路"
+  }
+},
+{
+  "type": "relation",
+  "id": 1953505,
+  "tags": {
+    "alt_name:en": "Shijiazhuang–Taiyuan Railway",
+    "description:en": "Shitai Railway connects Shijiazhuang and Taiyuan, the provincial capitals of Hebei and Shanxi.",
+    "from": "和平线路所",
+    "name": "石太线",
+    "name:en": "Shitai Railway",
+    "name:zh": "石太线",
+    "network": "中国铁路",
+    "operator": "中国铁路",
+    "operator:en": "China Railway",
+    "operator:wikidata": "Q1073489",
+    "operator:zh": "中国铁路",
+    "owner:note": "赛鱼至皇后园属大秦铁路股份有限公司",
+    "ref": "0303",
+    "route": "railway",
+    "to": "皇后园",
+    "type": "route",
+    "wikidata": "Q5946191",
+    "wikipedia": "zh:石太铁路"
+  }
+},
+{
+  "type": "relation",
+  "id": 1953506,
+  "tags": {
+    "alt_name:en": "Taiyuan–Jiaozuo Railway",
+    "from": "修文",
+    "name": "太焦线",
+    "name:en": "Taijiao Line",
+    "name:zh": "太焦线",
+    "network": "中国铁路",
+    "operator": "中国铁路",
+    "operator:en": "China Railway",
+    "operator:wikidata": "Q1073489",
+    "operator:zh": "中国铁路",
+    "owner:note": "夏店至修文属大秦铁路股份有限公司",
+    "ref": "0032",
+    "route": "railway",
+    "to": "月山",
+    "type": "route",
+    "wikidata": "Q7676663",
+    "wikipedia": "en:Taiyuan–Jiaozuo Railway",
+    "wikipedia:zh": "太焦铁路"
+  }
+},
+{
+  "type": "relation",
+  "id": 1955107,
+  "tags": {
+    "alt_name:en": "Old Loudi – Shaoyang Railway",
+    "name": "老娄邵铁路",
+    "name:en": "Old Loushao Railway",
+    "network": "中国铁路",
+    "route": "railway",
+    "type": "route"
+  }
+},
+{
+  "type": "relation",
+  "id": 1964519,
+  "tags": {
+    "alt_name:en": "Xi'an–Ankang Railway",
+    "description:en": "Xikang Railway connects Xi'an, Shaanxi with Ankang, Shaanxi.",
+    "from": "新丰镇",
+    "name": "西康线",
+    "name:en": "Xikang Railway",
+    "name:zh": "西康线",
+    "network": "中国铁路",
+    "operator": "中国铁路西安局",
+    "ref": "0428",
+    "route": "railway",
+    "to": "安康东",
+    "type": "route",
+    "wikidata": "Q8044032",
+    "wikipedia": "zh:西康铁路"
+  }
+},
+{
+  "type": "relation",
+  "id": 1965907,
+  "tags": {
+    "alt_name:en": "Chengdu–Chongqing Railway",
+    "description": "Single-track electrified line between Chengdu and Chongqing.",
+    "from": "成都",
+    "name": "成渝线",
+    "name:en": "Chengdu–Chongqing railway",
+    "name:zh": "成渝线",
+    "network": "中国铁路",
+    "operator": "中国铁路",
+    "operator:en": "China Railway",
+    "operator:wikidata": "Q1073489",
+    "operator:zh": "中国铁路",
+    "ref": "0805",
+    "route": "railway",
+    "to": "重庆",
+    "type": "route",
+    "wikidata": "Q836399",
+    "wikipedia": "zh:成渝铁路"
+  }
+},
+{
+  "type": "relation",
+  "id": 1976829,
+  "tags": {
+    "alt_name": "大秦铁路",
+    "alt_name:en": "Datong–Qinhuangdao Railway",
+    "description": "653 km long coal-transport railway from Datong, Shanxi to Qinhuangdao, Hebei.",
+    "from": "韩家岭",
+    "name": "大秦线",
+    "name:en": "Daqin Line",
+    "name:zh": "大秦线",
+    "network": "中国铁路",
+    "operator": "中国铁路",
+    "operator:en": "China Railway",
+    "operator:wikidata": "Q1073489",
+    "operator:zh": "中国铁路",
+    "owner": "中国铁路",
+    "ref": "0313",
+    "route": "railway",
+    "to": "柳村",
+    "type": "route",
+    "wikidata": "Q749784",
+    "wikipedia": "zh:大秦铁路"
+  }
+},
+{
+  "type": "relation",
+  "id": 1988906,
+  "tags": {
+    "from": "图们",
+    "name": "图佳线",
+    "name:en": "Tujia Railway",
+    "name:zh-Latn-pinyin": "tújiā tiĕlù",
+    "network": "中国铁路",
+    "operator": "中国铁路哈尔滨局集团有限公司",
+    "operator:en": "China Railway Harbin Group",
+    "operator:wikidata": "Q10922014",
+    "operator:zh": "中国铁路哈尔滨局集团有限公司",
+    "ref": "0011",
+    "route": "railway",
+    "to": "佳木斯",
+    "type": "route",
+    "wikidata": "Q5154391",
+    "wikipedia": "zh:图佳铁路"
+  }
+},
+{
+  "type": "relation",
+  "id": 1989405,
+  "tags": {
+    "alt_name:en": "Jiaozhou–Xinyi Railway",
+    "from": "胶州",
+    "name": "胶新线",
+    "name:en": "Jiaoxin Railway",
+    "name:zh": "胶新线",
+    "network": "中国铁路",
+    "operator": "中国铁路济南局集团有限公司",
+    "ref": "0539",
+    "route": "railway",
+    "to": "新沂西",
+    "type": "route",
+    "usage": "main",
+    "wikidata": "Q6191929",
+    "wikipedia": "zh:胶新铁路"
+  }
+},
+{
+  "type": "relation",
+  "id": 1992116,
+  "tags": {
+    "from": "甘泉北",
+    "name": "甘钟线",
+    "name:en": "Ganquanbei - Zhongjiacun Railway",
+    "name:zh": "甘钟线",
+    "network": "中国铁路",
+    "owner": "陕西西延铁路有限责任公司",
+    "ref": "2475",
+    "route": "railway",
+    "to": "钟家村",
+    "type": "route",
+    "wikidata": "Q13553636",
+    "wikipedia": "zh:西延铁路"
+  }
+},
+{
+  "type": "relation",
+  "id": 1992417,
+  "tags": {
+    "alt_name": "咸铜铁路",
+    "alt_name:en": "Xiantong Railway;Xianyang-Tongchuan Railway",
+    "alt_name:zh": "咸铜铁路",
+    "from": "咸阳",
+    "name": "咸铜线",
+    "name:en": "Xiantong Line",
+    "name:zh": "咸铜线",
+    "name:zh-Latn-pinyin": "xiántóng tiĕlù",
+    "network": "中国铁路",
+    "ref": "0455",
+    "route": "railway",
+    "to": "铜川东",
+    "type": "route",
+    "wikidata": "Q10921800",
+    "wikipedia": "zh:咸铜铁路"
+  }
+},
+{
+  "type": "relation",
+  "id": 1992914,
+  "tags": {
+    "alt_name": "梅七铁路",
+    "description": "计划从陕西富平梅家坪到黄陵七里镇，但因故只修到铜川前河车站",
+    "electrified": "contact_line",
+    "frequency": "50",
+    "from": "梅家坪",
+    "name": "梅前线",
+    "network": "中国铁路",
+    "ref": "0459",
+    "route": "railway",
+    "to": "前河镇",
+    "type": "route",
+    "voltage": "25000"
+  }
+},
+{
+  "type": "relation",
+  "id": 1999084,
+  "tags": {
+    "alt_name": "石长铁路",
+    "alt_name:en": "Shimen-Changsha Railway",
+    "from": "石门县北",
+    "name": "石长线",
+    "name:en": "Shichang Railway",
+    "network": "中国铁路",
+    "owner": "石长铁路有限责任公司",
+    "ref": "0717",
+    "route": "railway",
+    "to": "捞刀河",
+    "type": "route",
+    "usage": "main"
+  }
+},
+{
+  "type": "relation",
+  "id": 2007025,
+  "tags": {
+    "from": "畲江",
+    "name": "畲龙线",
+    "network": "中国铁路",
+    "owner": "广梅汕铁路有限责任公司",
+    "ref": "0716",
+    "route": "railway",
+    "to": "龙湖",
+    "type": "route",
+    "wikidata": "Q11062281",
+    "wikipedia": "zh:广梅汕铁路"
+  }
+},
+{
+  "type": "relation",
+  "id": 2009022,
+  "tags": {
+    "from": "漳平",
+    "name": "漳龙线",
+    "name:zh": "漳龙线",
+    "network": "中国铁路",
+    "operator": "中国铁路",
+    "operator:en": "China Railway",
+    "operator:wikidata": "Q1073489",
+    "operator:zh": "中国铁路",
+    "ref": "0067",
+    "route": "railway",
+    "to": "龙川",
+    "type": "route"
+  }
+},
+{
+  "type": "relation",
+  "id": 2047712,
+  "tags": {
+    "description": "Single-track railroad connecting Tongling in Anhui and Jiujiang in Jiangxi.",
+    "from": "狮子山",
+    "name": "铜九线",
+    "name:en": "Tongjiu Railway",
+    "name:zh": "铜九线",
+    "network": "中国铁路",
+    "ref": "0680",
+    "route": "railway",
+    "to": "湖口",
+    "type": "route",
+    "wikidata": "Q7821116",
+    "wikipedia": "zh:铜九铁路"
+  }
+},
+{
+  "type": "relation",
+  "id": 2047770,
+  "tags": {
+    "alt_name": "合九铁路",
+    "from": "派河线路所",
+    "name": "合九线",
+    "name:en": "Hefei-Jiujiang Railway",
+    "name:zh": "合九线",
+    "network": "中国铁路",
+    "owner": "合武铁路有限公司",
+    "ref": "0644",
+    "route": "railway",
+    "to": "孔垄",
+    "type": "route"
+  }
+},
+{
+  "type": "relation",
+  "id": 2047907,
+  "tags": {
+    "from": "怀宁",
+    "name": "安庆线",
+    "name:en": "Anqing Railway",
+    "name:zh": "安庆线",
+    "network": "中国铁路",
+    "owner": "合武铁路有限责任公司",
+    "ref": "0645",
+    "route": "railway",
+    "to": "安庆",
+    "type": "route"
+  }
+},
+{
+  "type": "relation",
+  "id": 2050565,
+  "tags": {
+    "alt_name:en": "Jinhua–Wenzhou Railway",
+    "description": "Railway connecting Jinhua and Wenzhou in Zhejiang.",
+    "from": "金华南",
+    "name": "金温货线",
+    "name:en": "Jinwenhuo Line",
+    "name:zh": "金温货线",
+    "network": "中国铁路",
+    "old_name": "金温线",
+    "owner": "浙江金温铁道开发有限公司",
+    "ref": "0613",
+    "route": "railway",
+    "to": "温州",
+    "type": "route"
+  }
+},
+{
+  "type": "relation",
+  "id": 2052884,
+  "tags": {
+    "alt_name:en": "Longyan–Xiamen Railway",
+    "description:en": "Dual-track, electrified high-speed railway connecting Longyan and Xiamen, Fujian",
+    "from": "龙岩",
+    "loc_name": "龙厦铁路",
+    "name": "龙漳线",
+    "name:en": "Longxia Railway",
+    "network": "中国铁路",
+    "not:operator:wikidata": "Q1073489",
+    "operator": "中国铁路",
+    "owner": "龙岩铁路有限责任公司",
+    "ref": "0693",
+    "route": "railway",
+    "start_date": "2012",
+    "to": "北溪头线路所",
+    "type": "route",
+    "wikidata": "Q6674574",
+    "wikipedia": "zh:龙厦铁路"
+  }
+},
+{
+  "type": "relation",
+  "id": 2052885,
+  "tags": {
+    "from": "杭州东",
+    "name": "杭深线",
+    "name:en": "Hangzhou-Shenzhen Line",
+    "name:zh": "杭深线",
+    "name:zh-Hans": "杭深线",
+    "name:zh-Hant": "杭深線",
+    "network": "中国铁路",
+    "operator": "中国铁路",
+    "operator:en": "China Railway",
+    "operator:wikidata": "Q1073489",
+    "operator:zh": "中国铁路",
+    "ref": "3009",
+    "route": "railway",
+    "to": "深圳北",
+    "type": "route",
+    "via": "杭州东站;杭州南站;绍兴北站;绍兴东站;余姚北站;庄桥站;宁波站;奉化站;宁海站;三门县站;临海站;台州西站;温岭站;雁荡山站;乐清东站;乐清站;温州南站;瑞安站;平阳站;苍南站;福鼎站;太姥山站;霞浦站;福安站;宁德站;罗源站;连江站;福州站;福州南站;福清站;涵江站;莆田站;仙游站;惠安站;泉州站;晋江站;厦门北站;角美站;漳州站;漳浦站;云霄站;诏安站;饶平站;潮汕站;潮阳站;普宁站;葵潭站;陆丰站;汕尾站;鲘门站;惠东南站;惠阳站;深圳坪山站;深圳北站",
+    "wikidata": "Q846528",
+    "wikipedia": "zh:杭福深客運專線"
+  }
+},
+{
+  "type": "relation",
+  "id": 2067465,
+  "tags": {
+    "alt_name:cs": "Železniční trať Šen-ta",
+    "from": "沈阳北",
+    "name": "沈大线",
+    "name:cs": "Železniční trať Šen-jang – Ta-lien",
+    "name:en": "Shenda Railway",
+    "network": "中国铁路",
+    "operator": "中国铁路",
+    "operator:en": "China Railway",
+    "operator:wikidata": "Q1073489",
+    "operator:zh": "中国铁路",
+    "ref": "0231",
+    "route": "railway",
+    "to": "大连",
+    "type": "route"
+  }
+},
+{
+  "type": "relation",
+  "id": 2070913,
+  "tags": {
+    "from": "凤凰城",
+    "name": "凤上线",
+    "name:en": "Fengshang Line",
+    "name:zh": "凤上线",
+    "name:zh-Hant": "鳳上鐵路",
+    "network": "中国铁路",
+    "operator": "中国铁路沈阳局",
+    "ref": "0241",
+    "route": "railway",
+    "to": "上河口",
+    "type": "route",
+    "wikidata": "Q10295904",
+    "wikipedia": "zh:凤上铁路"
+  }
+},
+{
+  "type": "relation",
+  "id": 2084094,
+  "tags": {
+    "alt_name": "皖赣铁路",
+    "alt_name:en": "Anhui–Jiangxi Railway",
+    "colour": "#be2d2c",
+    "from": "火龙岗",
+    "name": "皖赣线",
+    "name:de": "Wan'gan-Bahn",
+    "name:en": "Wan'gan Railway",
+    "network": "中国铁路",
+    "operator": "中国铁路",
+    "operator:en": "China Railway",
+    "operator:wikidata": "Q1073489",
+    "operator:zh": "中国铁路",
+    "public_transport:version": "2",
+    "ref": "0621",
+    "route": "railway",
+    "to": "贵溪",
+    "type": "route",
+    "wikidata": "Q4764388",
+    "wikipedia": "zh:皖赣铁路"
+  }
+},
+{
+  "type": "relation",
+  "id": 2101041,
+  "tags": {
+    "from": "黎塘",
+    "name": "黎湛线",
+    "name:en": "Lizhan Railway",
+    "network": "中国铁路",
+    "operator": "中国铁路",
+    "operator:en": "China Railway",
+    "operator:wikidata": "Q1073489",
+    "operator:zh": "中国铁路",
+    "ref": "0752",
+    "route": "railway",
+    "to": "湛江",
+    "type": "route",
+    "wikidata": "Q11178816",
+    "wikipedia": "zh:黎湛铁路"
+  }
+},
+{
+  "type": "relation",
+  "id": 2105591,
+  "tags": {
+    "name:en": "Shenhe railway",
+    "network": "中国铁路",
+    "route": "railway",
+    "type": "route"
+  }
+},
+{
+  "type": "relation",
+  "id": 2129275,
+  "tags": {
+    "alt_name": "海南环岛高铁线东段",
+    "from": "海口",
+    "highspeed": "yes",
+    "name": "海南东环高速线",
+    "name:en": "Hainan Eastern Ring High-Speed Line",
+    "name:zh": "海南东环高速线",
+    "network": "中国铁路",
+    "operator": "中国铁路",
+    "operator:en": "China Railway",
+    "operator:wikidata": "Q1073489",
+    "operator:zh": "中国铁路",
+    "owner": "海南铁路有限公司",
+    "ref": "3018",
+    "route": "railway",
+    "to": "三亚",
+    "type": "route",
+    "via": "美兰;文昌;琼海;博鳌;万宁;神州;陵水;亚龙湾;三亚",
+    "wikidata": "Q1396886",
+    "wikipedia": "en:Hainan eastern ring high-speed railway"
+  }
+},
+{
+  "type": "relation",
+  "id": 2143432,
+  "tags": {
+    "from": "叶柏寿",
+    "name": "叶赤线",
+    "name:en": "Yechi Railway",
+    "network": "中国铁路",
+    "ref": "0265",
+    "route": "railway",
+    "to": "赤峰南",
+    "type": "route",
+    "wikidata": "Q10916463",
+    "wikipedia": "zh:叶赤铁路"
+  }
+},
+{
+  "type": "relation",
+  "id": 2143627,
+  "tags": {
+    "from": "承德",
+    "name": "承隆线",
+    "name:en": "Chenglong railway",
+    "name:zh": "承隆线",
+    "network": "中国铁路",
+    "route": "railway",
+    "to": "隆化",
+    "type": "route",
+    "wikidata": "Q11076394",
+    "wikipedia": "zh:承隆铁路"
+  }
+},
+{
+  "type": "relation",
+  "id": 2148181,
+  "tags": {
+    "alt_name:en": "Yitulihe-Jiagedaqi Railway",
+    "from": "伊图里河",
+    "name": "伊加线",
+    "name:en": "Yijia Railway",
+    "network": "中国铁路",
+    "operator": "中国铁路哈尔滨局集团有限公司",
+    "operator:en": "China Railway Harbin Group",
+    "operator:wikidata": "Q10922014",
+    "operator:zh": "中国铁路哈尔滨局集团有限公司",
+    "ref": "0106",
+    "route": "railway",
+    "to": "加格达奇",
+    "type": "route",
+    "wikidata": "Q6991631",
+    "wikipedia": "en:Nenjiang–Greater Khingan Forest Railway"
+  }
+},
+{
+  "type": "relation",
+  "id": 2148885,
+  "tags": {
+    "alt_name:en": "Nenjiang-Heishanbao Railway",
+    "name": "嫩黑线",
+    "name:en": "Nenhei Railway",
+    "network": "中国铁路",
+    "owner": "黑龙江省嫩江铁路有限责任公司",
+    "route": "railway",
+    "type": "route"
+  }
+},
+{
+  "type": "relation",
+  "id": 2150263,
+  "tags": {
+    "alt_name": "齐北铁路",
+    "alt_name:en": "Qiqihar–Bei'an Railway",
+    "from": "齐齐哈尔",
+    "name": "齐北线",
+    "name:en": "Qibei Railway",
+    "name:zh": "齐北线",
+    "network": "中国铁路",
+    "operator": "中国铁路哈尔滨局集团有限公司",
+    "operator:en": "China Railway Harbin Group",
+    "operator:wikidata": "Q10922014",
+    "operator:zh": "中国铁路哈尔滨局集团有限公司",
+    "ref": "0101",
+    "route": "railway",
+    "to": "北安",
+    "type": "route",
+    "wikidata": "Q1441716",
+    "wikipedia": "zh:齐北线"
+  }
+},
+{
+  "type": "relation",
+  "id": 2153694,
+  "tags": {
+    "from": "白城",
+    "name": "白阿线",
+    "name:en": "Bai'a railway line",
+    "name:zh-Latn-pinyin": "báiā tiĕlù",
+    "network": "中国铁路",
+    "operator": "中国铁路沈阳局集团有限公司",
+    "ref": "0204",
+    "route": "railway",
+    "to": "伊尔施",
+    "type": "route",
+    "wikipedia": "zh:白阿铁路"
+  }
+},
+{
+  "type": "relation",
+  "id": 2155196,
+  "tags": {
+    "alt_name:en": "Tongliao–Ranghulu Railway",
+    "from": "通辽",
+    "name": "通让线",
+    "name:en": "Tongrang Railway",
+    "network": "中国铁路",
+    "open_date": "1966-12",
+    "operator": "中国铁路哈尔滨局集团有限公司",
+    "operator:en": "China Railway Harbin Group",
+    "operator:wikidata": "Q10922014",
+    "operator:zh": "中国铁路哈尔滨局集团有限公司",
+    "ref": "0014",
+    "route": "railway",
+    "to": "大庆西",
+    "type": "route",
+    "wikidata": "Q7821111",
+    "wikipedia": "zh:通让铁路"
+  }
+},
+{
+  "type": "relation",
+  "id": 2190221,
+  "tags": {
+    "alt_name:en": "Guangtong–Dali Railway",
+    "name": "广大线",
+    "name:en": "Guangda Railway",
+    "name:zh": "广大线",
+    "network": "中国铁路",
+    "owner": "滇西铁路有限责任公司",
+    "ref": "1825",
+    "route": "railway",
+    "type": "route",
+    "wikipedia": "en:Guangtong–Dali Railway"
+  }
+},
+{
+  "type": "relation",
+  "id": 2191340,
+  "tags": {
+    "alt_name:en": "Guiyang–Kunming Railway",
+    "description": "2006年12月31日18时起，沪杭线与浙赣线、湘黔线、贵昆线合并为沪昆线。",
+    "from": "贵阳",
+    "name": "(原)贵昆线",
+    "name:en": "Guikun Railway",
+    "name:zh": "(原)贵昆线",
+    "network": "中国铁路",
+    "operator": "中国铁路",
+    "operator:en": "China Railway",
+    "operator:wikidata": "Q1073489",
+    "operator:zh": "中国铁路",
+    "route": "railway",
+    "to": "昆明",
+    "type": "route",
+    "wikidata": "Q11634786",
+    "wikipedia": "zh:贵昆铁路"
+  }
+},
+{
+  "type": "relation",
+  "id": 2196356,
+  "tags": {
+    "from": "达州",
+    "name": "达万线",
+    "name:en": "Dawan Railway",
+    "name:zh": "达万线",
+    "network": "中国铁路",
+    "owner": "达成铁路有限责任公司",
+    "ref": "达万线",
+    "route": "railway",
+    "to": "万州",
+    "type": "route",
+    "wikipedia": "zh:达万铁路"
+  }
+},
+{
+  "type": "relation",
+  "id": 2201129,
+  "tags": {
+    "alt_name:en": "Hankou–Danjiangkou Railway",
+    "from": "汉口",
+    "name": "汉丹线",
+    "name:en": "Handan Railway",
+    "name:zh": "汉丹线",
+    "network": "中国铁路",
+    "ref": "0430",
+    "route": "railway",
+    "to": "丹江",
+    "type": "route",
+    "wikipedia": "en:Hankou–Danjiangkou Railway",
+    "wikipedia:zh": "汉丹铁路"
+  }
+},
+{
+  "type": "relation",
+  "id": 2203703,
+  "tags": {
+    "alt_name:en": "Wuhan–Jiujiang Railway",
+    "description": "Double-track, electrified railroad in central China between Wuhan in Hubei and Jiujiang in Jiangxi",
+    "from": "武昌东",
+    "name": "武九线",
+    "name:en": "Wujiu Railway",
+    "network": "中国铁路",
+    "operator": "中国铁路",
+    "operator:en": "China Railway",
+    "operator:wikidata": "Q1073489",
+    "operator:zh": "中国铁路",
+    "ref": "0046",
+    "route": "railway",
+    "to": "庐山",
+    "type": "route"
+  }
+},
+{
+  "type": "relation",
+  "id": 2224498,
+  "tags": {
+    "electrified": "no",
+    "from": "白银西",
+    "gauge": "1435",
+    "name": "红会线",
+    "name:en": "Honghui Line",
+    "name:zh": "红会线",
+    "network": "中国铁路",
+    "operator": "中国铁路",
+    "operator:en": "China Railway",
+    "operator:wikidata": "Q1073489",
+    "operator:zh": "中国铁路",
+    "ref": "0904",
+    "route": "railway",
+    "to": "红会",
+    "type": "route",
+    "usage": "branch",
+    "wikidata": "Q19856159",
+    "wikipedia": "zh:红会铁路"
+  }
+},
+{
+  "type": "relation",
+  "id": 2237862,
+  "tags": {
+    "from": "太原南",
+    "name": "太中线",
+    "name:en": "Taizhong Line",
+    "network": "中国铁路",
+    "operator": "中国铁路",
+    "operator:en": "China Railway",
+    "operator:wikidata": "Q1073489",
+    "operator:zh": "中国铁路",
+    "ref": "0096",
+    "route": "railway",
+    "to": "黄羊湾",
+    "type": "route",
+    "wikidata": "Q724579",
+    "wikipedia": "zh:太中银铁路"
+  }
+},
+{
+  "type": "relation",
+  "id": 2529615,
+  "tags": {
+    "alt_name:cs": "Železniční trať Ťing-jüan",
+    "alt_name:en": "Beijing–Yuanping Railway",
+    "from": "石景山南",
+    "name": "京原线",
+    "name:cs": "Železniční trať Peking – Jüan-pching",
+    "name:en": "Jingyuan Line",
+    "name:nan": "Kiaⁿ-goân-sòaⁿ",
+    "name:nan-Hant": "京原線",
+    "name:nan-Latn-pehoeji": "Kiaⁿ-goân-sòaⁿ",
+    "name:nan-Latn-tailo": "Kiann-guân-suànn",
+    "name:zh": "京原线",
+    "name:zh-Latn-pinyin": "jīngyuán tiělù",
+    "network": "中国铁路",
+    "owner:note": "灵丘至薛孤属大秦铁路股份有限公司",
+    "ref": "0302",
+    "route": "railway",
+    "to": "薛孤",
+    "type": "route",
+    "wikidata": "Q4881227",
+    "wikipedia": "zh:京原铁路"
+  }
+},
+{
+  "type": "relation",
+  "id": 2728709,
+  "tags": {
+    "alt_name": "广珠铁路",
+    "from": "江村",
+    "name": "广珠线",
+    "name:en": "Guangzhu Line",
+    "name:yue": "廣珠線",
+    "name:zh": "广珠线",
+    "name:zh-Hans": "广珠线",
+    "name:zh-Hant": "廣珠線",
+    "network": "中国铁路",
+    "operator": "中国铁路",
+    "operator:en": "China Railway",
+    "operator:wikidata": "Q1073489",
+    "operator:zh": "中国铁路",
+    "owner": "广珠铁路有限责任公司",
+    "ref": "0710",
+    "route": "railway",
+    "to": "高栏港",
+    "type": "route"
+  }
+},
+{
+  "type": "relation",
+  "id": 2762913,
+  "tags": {
+    "alt_name": "浑白铁路",
+    "alt_name:en": "Hunjiang - Baihe Railway",
+    "from": "白山市",
+    "name": "浑白线",
+    "name:zh": "浑白线",
+    "network": "中国铁路",
+    "operator": "中国铁路",
+    "operator:en": "China Railway",
+    "operator:wikidata": "Q1073489",
+    "operator:zh": "中国铁路",
+    "ref": "0217",
+    "route": "railway",
+    "to": "长白山",
+    "type": "route",
+    "wikidata": "Q15913041",
+    "wikipedia": "zh:浑白铁路"
+  }
+},
+{
+  "type": "relation",
+  "id": 2967886,
+  "tags": {
+    "alt_name:en": "Second Xiangfan-Chongqing Railway",
+    "description": "dual-track electrified railroad line",
+    "name": "襄渝二线",
+    "name:en": "2nd. Xiangyu Railway",
+    "name:zh": "襄渝二线",
+    "network": "中国铁路",
+    "route": "railway",
+    "type": "route",
+    "wikipedia": "en:Xiangyang–Chongqing Railway"
+  }
+},
+{
+  "type": "relation",
+  "id": 2969345,
+  "tags": {
+    "alt_name:en": "Yangpingguan–Ankang Railway",
+    "from": "阳平关",
+    "name": "阳安线",
+    "name:en": "Yang'an Line",
+    "name:zh": "阳安线",
+    "network": "中国铁路",
+    "operator": "中国铁路",
+    "operator:en": "China Railway",
+    "operator:wikidata": "Q1073489",
+    "operator:zh": "中国铁路",
+    "ref": "0456",
+    "route": "railway",
+    "to": "安康",
+    "type": "route",
+    "wikipedia": "en:Yangpingguan–Ankang railway"
+  }
+},
+{
+  "type": "relation",
+  "id": 2973914,
+  "tags": {
+    "alt_name:en": "Handan–Changzhi Railway",
+    "from": "邯郸南",
+    "name": "邯长线",
+    "name:en": "Hanchang Line",
+    "name:zh": "邯长线",
+    "network": "中国铁路",
+    "operator": "中国铁路",
+    "operator:en": "China Railway",
+    "operator:wikidata": "Q1073489",
+    "operator:zh": "中国铁路",
+    "ref": "0031",
+    "route": "railway",
+    "to": "长治北",
+    "type": "route",
+    "wikidata": "Q5647250",
+    "wikipedia": "zh:邯长铁路",
+    "wikipedia:en": "Handan–Changzhi railway"
+  }
+},
+{
+  "type": "relation",
+  "id": 2973915,
+  "tags": {
+    "alt_name:en": "Matou–Cishan Railway",
+    "from": "马头",
+    "name": "马磁线",
+    "name:en": "Maci Railway",
+    "name:zh": "马磁线",
+    "network": "中国铁路",
+    "ref": "0384",
+    "route": "railway",
+    "to": "磁山",
+    "type": "route"
+  }
+},
+{
+  "type": "relation",
+  "id": 2973916,
+  "tags": {
+    "alt_name:en": "Shahe–Wuji Railway",
+    "from": "沙河市",
+    "name": "沙午线",
+    "name:en": "Shawu Railway",
+    "name:zh": "沙午线",
+    "network": "中国铁路",
+    "ref": "0381",
+    "route": "railway",
+    "to": "午汲",
+    "type": "route",
+    "wikidata": "Q15923230",
+    "wikipedia": "zh:沙午铁路"
+  }
+},
+{
+  "type": "relation",
+  "id": 2975572,
+  "tags": {
+    "alt_name:en": "Shijiazhuang–Dezhou Railway",
+    "description:en": "Shide Railway connects Shijiazhuang and Dezhou of Shandong Province.",
+    "from": "石工",
+    "name": "石德线",
+    "name:de": "Shide-Bahn",
+    "name:en": "Shide Railway",
+    "name:zh": "石德线",
+    "network": "中国铁路",
+    "ref": "0373",
+    "route": "railway",
+    "to": "德州",
+    "type": "route",
+    "wikidata": "Q11586522",
+    "wikipedia": "zh:石德铁路"
+  }
+},
+{
+  "type": "relation",
+  "id": 2978898,
+  "tags": {
+    "description": "Railway from Jixi West to Xiachengzi",
+    "from": "下城子",
+    "name": "城鸡线",
+    "name:en": "Chengji Railway",
+    "name:zh-Latn-pinyin": "chéngjī tiĕlù",
+    "network": "中国铁路",
+    "operator": "中国铁路哈尔滨局集团有限公司",
+    "operator:en": "China Railway Harbin Group",
+    "operator:wikidata": "Q10922014",
+    "operator:zh": "中国铁路哈尔滨局集团有限公司",
+    "ref": "0134",
+    "route": "railway",
+    "to": "76km线路所",
+    "type": "route",
+    "wikidata": "Q10930137",
+    "wikipedia": "zh:城鸡铁路"
+  }
+},
+{
+  "type": "relation",
+  "id": 2981307,
+  "tags": {
+    "alt_name:en": "Yakeshi–Greater Khingan Forest Railway",
+    "from": "牙克石",
+    "name": "牙林线",
+    "name:en": "Yalin Railway",
+    "network": "中国铁路",
+    "operator": "中国铁路哈尔滨局集团有限公司",
+    "operator:en": "China Railway Harbin Group",
+    "operator:wikidata": "Q10922014",
+    "operator:zh": "中国铁路哈尔滨局集团有限公司",
+    "ref": "0107",
+    "route": "railway",
+    "to": "满归",
+    "type": "route",
+    "wikidata": "Q15913499",
+    "wikipedia": "zh:牙林铁路"
+  }
+},
+{
+  "type": "relation",
+  "id": 2981308,
+  "tags": {
+    "alt_name:en": "Yakeshi–Greater Khingan Forest Railway",
+    "from": "朝中",
+    "name": "朝乌线",
+    "name:en": "Chaowu Railway",
+    "network": "中国铁路",
+    "operator": "中国铁路哈尔滨局集团有限公司",
+    "operator:en": "China Railway Harbin Group",
+    "operator:wikidata": "Q10922014",
+    "operator:zh": "中国铁路哈尔滨局集团有限公司",
+    "ref": "0108",
+    "route": "railway",
+    "to": "莫尔道嘎",
+    "type": "route",
+    "wikidata": "Q11092498",
+    "wikipedia": "zh:朝乌铁路"
+  }
+},
+{
+  "type": "relation",
+  "id": 2984718,
+  "tags": {
+    "alt_name:en": "Ganzhou–Longyan Railway",
+    "from": "赣州东",
+    "name": "赣龙线",
+    "name:en": "Ganlong Railway",
+    "network": "中国铁路",
+    "operator": "中国铁路",
+    "operator:en": "China Railway",
+    "operator:wikidata": "Q1073489",
+    "operator:zh": "中国铁路",
+    "ref": "0661",
+    "route": "railway",
+    "to": "龙岩",
+    "type": "route",
+    "wikidata": "Q15090600",
+    "wikipedia": "zh:赣龙铁路"
+  }
+},
+{
+  "type": "relation",
+  "id": 2986496,
+  "tags": {
+    "alt_name:en": "Jinzhou–Chengde Railway",
+    "from": "锦州",
+    "name": "锦承线",
+    "name:en": "Jincheng Railway",
+    "network": "中国铁路",
+    "note": "don't mix Jincheng up with Jingcheng !",
+    "ref": "0022",
+    "route": "railway",
+    "to": "上板城",
+    "type": "route",
+    "wikidata": "Q15932194",
+    "wikipedia": "zh:锦承铁路"
+  }
+},
+{
+  "type": "relation",
+  "id": 2998442,
+  "tags": {
+    "alt_name:en": "Bei'an-Heihe Railway",
+    "from": "北安",
+    "name": "北黑线",
+    "name:en": "Beihei Railway",
+    "network": "中国铁路",
+    "note": "北黑线： 北安-龙镇段由中国铁路哈尔滨局集团有限公司代管； 龙镇-黑河段由黑河地方铁路公司独立管辖。",
+    "owner": "黑龙江省黑河铁路（集团）有限责任公司",
+    "ref": "0122",
+    "route": "railway",
+    "to": "黑河",
+    "type": "route",
+    "wikidata": "Q10904139",
+    "wikipedia": "zh:北黑铁路"
+  }
+},
+{
+  "type": "relation",
+  "id": 2998518,
+  "tags": {
+    "alt_name:en": "Harbin–Bei'an Railway",
+    "from": "哈尔滨东",
+    "name": "滨北线",
+    "name:en": "Binbei Railway",
+    "name:zh": "滨北线",
+    "network": "中国铁路",
+    "operator": "中国铁路哈尔滨局集团有限公司",
+    "operator:en": "China Railway Harbin Group",
+    "operator:wikidata": "Q10922014",
+    "operator:zh": "中国铁路哈尔滨局集团有限公司",
+    "ref": "0121",
+    "route": "railway",
+    "to": "北安",
+    "type": "route",
+    "wikidata": "Q903073",
+    "wikipedia": "zh:滨北铁路"
+  }
+},
+{
+  "type": "relation",
+  "id": 2998525,
+  "tags": {
+    "from": "绥化",
+    "name": "绥佳线",
+    "name:en": "Suijia Railway",
+    "network": "中国铁路",
+    "operator": "中国铁路哈尔滨局集团有限公司",
+    "operator:en": "China Railway Harbin Group",
+    "operator:wikidata": "Q10922014",
+    "operator:zh": "中国铁路哈尔滨局集团有限公司",
+    "ref": "0123",
+    "route": "railway",
+    "to": "佳木斯",
+    "type": "route",
+    "wikidata": "Q19853316",
+    "wikipedia": "zh:绥佳铁路"
+  }
+},
+{
+  "type": "relation",
+  "id": 3006125,
+  "tags": {
+    "from": "辽阳",
+    "name": "辽溪线",
+    "name:en": "Liaoxi Line",
+    "name:zh": "辽溪线",
+    "network": "中国铁路",
+    "ref": "0236",
+    "route": "railway",
+    "to": "本溪",
+    "type": "route",
+    "wikidata": "Q11642659",
+    "wikipedia": "zh:辽溪铁路"
+  }
+},
+{
+  "type": "relation",
+  "id": 3006204,
+  "tags": {
+    "from": "周水子",
+    "name": "旅顺线",
+    "name:en": "Lushun Railway",
+    "network": "中国铁路",
+    "ref": "0247",
+    "route": "railway",
+    "to": "旅顺",
+    "type": "route",
+    "wikidata": "Q11085374",
+    "wikipedia": "zh:旅顺支线"
+  }
+},
+{
+  "type": "relation",
+  "id": 3006336,
+  "tags": {
+    "alt_name": "本溪湖线",
+    "name": "威宁线",
+    "name:en": "Weining Railway",
+    "network": "中国铁路",
+    "route": "railway",
+    "type": "route"
+  }
+},
+{
+  "type": "relation",
+  "id": 3006406,
+  "tags": {
+    "alt_name": "沈抚城际线",
+    "name": "抚顺线",
+    "network": "中国铁路",
+    "old_name": "苏抚铁路",
+    "route": "railway",
+    "type": "route"
+  }
+},
+{
+  "type": "relation",
+  "id": 3006633,
+  "tags": {
+    "alt_name:zh": "津山铁路",
+    "from": "南仓",
+    "name": "津山线",
+    "name:en": "Jinshan Line",
+    "name:zh": "津山线",
+    "network": "中国铁路",
+    "ref": "0023",
+    "route": "railway",
+    "to": "山海关",
+    "type": "route",
+    "via": "天津",
+    "wikidata": "Q8789537",
+    "wikipedia": "zh:津山铁路"
+  }
+},
+{
+  "type": "relation",
+  "id": 3028521,
+  "tags": {
+    "alt_name:en": "Shuohuang Line",
+    "from": "神池南",
+    "name": "朔黄线",
+    "name:en": "Shuohuang Line",
+    "name:zh": "朔黄线",
+    "network": "中国铁路",
+    "ref": "2302",
+    "route": "railway",
+    "to": "黄骅港",
+    "type": "route",
+    "wikidata": "Q11092295",
+    "wikipedia": "zh:朔黄铁路"
+  }
+},
+{
+  "type": "relation",
+  "id": 3065455,
+  "tags": {
+    "name": "遵小线",
+    "network": "中国铁路",
+    "owner": "承德遵小铁路有限公司",
+    "route": "railway",
+    "type": "route"
+  }
+},
+{
+  "type": "relation",
+  "id": 3077452,
+  "tags": {
+    "from": "长江埠",
+    "name": "长荆线",
+    "name:en": "Changjing Railway",
+    "name:zh": "长荆线",
+    "name:zh-Latn-pinyin": "chángjīng tiělù",
+    "network": "中国铁路",
+    "not:operator:wikidata": "Q1073489",
+    "operator": "中国铁路",
+    "owner": "湖北长荆铁路有限责任公司",
+    "ref": "0450",
+    "route": "railway",
+    "to": "荆门",
+    "type": "route",
+    "wikidata": "Q15924567",
+    "wikipedia": "zh:长荆铁路"
+  }
+},
+{
+  "type": "relation",
+  "id": 3077845,
+  "tags": {
+    "from": "鸭园",
+    "name": "鸭大线",
+    "name:zh": "鸭大线",
+    "name:zh-Hans": "鸭大线",
+    "name:zh-Hant": "鴨大線",
+    "network": "中国铁路",
+    "old_name": "大栗子線",
+    "operator": "中国铁路",
+    "operator:en": "China Railway",
+    "operator:wikidata": "Q1073489",
+    "operator:zh": "中国铁路",
+    "ref": "0216",
+    "route": "railway",
+    "to": "临江",
+    "type": "route",
+    "via": "白山市",
+    "wikidata": "Q15934030",
+    "wikipedia": "zh:鸭大铁路"
+  }
+},
+{
+  "type": "relation",
+  "id": 3078802,
+  "tags": {
+    "from": "辽源",
+    "name": "辽开线",
+    "network": "中国铁路",
+    "ref": "0232",
+    "route": "railway",
+    "to": "开原",
+    "type": "route"
+  }
+},
+{
+  "type": "relation",
+  "id": 3123846,
+  "tags": {
+    "alt_name:en": "Zixing–Xujiadong Railway",
+    "from": "许家洞",
+    "name": "资许铁路",
+    "name:en": "Zixu Railway",
+    "name:zh": "资许铁路",
+    "network": "中国铁路",
+    "ref": "0705",
+    "route": "railway",
+    "to": "三都",
+    "type": "route"
+  }
+},
+{
+  "type": "relation",
+  "id": 3182790,
+  "tags": {
+    "from": "抚州北",
+    "name": "抚江线",
+    "name:en": "FuJiang Line",
+    "name:zh": "抚江线",
+    "network": "中国铁路",
+    "operator": "中国铁路",
+    "operator:en": "China Railway",
+    "operator:wikidata": "Q1073489",
+    "operator:zh": "中国铁路",
+    "ref": "0667",
+    "route": "railway",
+    "to": "江边村",
+    "type": "route"
+  }
+},
+{
+  "type": "relation",
+  "id": 3183115,
+  "tags": {
+    "alt_name:en": "Zhejiang–Jiangxi Railway",
+    "description": "2006年12月31日18时起，沪杭线与浙赣线、湘黔线、贵昆线合并为沪昆线。",
+    "from": "笕桥",
+    "name": "(原)浙赣线",
+    "name:en": "Zhegan Railway",
+    "name:ja": "浙カン線",
+    "name:nan": "Tsiat-Kòng-thih-lōo",
+    "name:zh": "(原)浙赣线",
+    "network": "中国铁路",
+    "operator": "中国铁路",
+    "operator:en": "China Railway",
+    "operator:wikidata": "Q1073489",
+    "operator:zh": "中国铁路",
+    "route": "railway",
+    "to": "株洲",
+    "type": "route",
+    "wikidata": "Q11148920",
+    "wikipedia": "zh:浙赣铁路"
+  }
+},
+{
+  "type": "relation",
+  "id": 3184780,
+  "tags": {
+    "alt_name": "昌九城际铁路",
+    "description": "昌九城际铁路是中国一条连接江西省南昌市及九江市的城际铁路",
+    "from": "南昌西",
+    "name": "昌九城际线",
+    "name:en": "Nanchang–Jiujiang_Intercity_Railway",
+    "name:nan": "Chhiong-kiú Siâⁿ-chè-sòaⁿ",
+    "name:nan-Hans": "昌九城际线",
+    "name:nan-Latn-pehoeji": "Chhiong-kiú Siâⁿ-chè-sòaⁿ",
+    "name:nan-Latn-tailo": "Tshiong-kiú Siânn-tsè-suànn",
+    "name:zh": "昌九城际线",
+    "network": "中国铁路",
+    "operator": "中国铁路",
+    "operator:en": "China Railway",
+    "operator:wikidata": "Q1073489",
+    "operator:zh": "中国铁路",
+    "owner:note": "南昌西至乐化(不含)属向莆铁路股份有限公司，乐化至九江(不含沿线各站)属昌九城际铁路股份有限公司",
+    "ref": "3017",
+    "route": "railway",
+    "to": "九江",
+    "type": "route",
+    "wikidata": "Q2618320",
+    "wikipedia": "zh:昌九城际线"
+  }
+},
+{
+  "type": "relation",
+  "id": 3189506,
+  "tags": {
+    "description": "是一条货运线路起点终点均连接到京九线通车后货运列车可以不用经过南昌城区从而解决南昌站的客货相互制约运能的问题。",
+    "from": "乐化",
+    "name": "南昌枢纽西环线",
+    "name:zh": "南昌枢纽西环线",
+    "network": "中国铁路",
+    "operator": "中国铁路",
+    "operator:en": "China Railway",
+    "operator:wikidata": "Q1073489",
+    "operator:zh": "中国铁路",
+    "ref": "0692",
+    "route": "railway",
+    "to": "向塘",
+    "type": "route",
+    "wikidata": "Q15922573",
+    "wikipedia": "zh:南昌西环铁路"
+  }
+},
+{
+  "type": "relation",
+  "id": 3189831,
+  "tags": {
+    "alt_name:en": "Nanchang–Fuzhou high-speed railway",
+    "from": "南昌西",
+    "name": "昌福线",
+    "name:en": "ChangFu Line",
+    "name:nan": "Chhiong-hok-soaⁿ",
+    "name:nan-Latn-pehoeji": "Chhiong-hok-soaⁿ",
+    "name:nan-Latn-tailo": "Tshiong-hok-suann",
+    "name:zh": "昌福线",
+    "network": "中国铁路",
+    "owner:note": "南昌西至杜坞(不含)属向莆铁路股份有限公司",
+    "ref": "0694",
+    "route": "railway",
+    "to": "福州",
+    "type": "route",
+    "wikidata": "Q11087641",
+    "wikipedia": "zh:昌福铁路"
+  }
+},
+{
+  "type": "relation",
+  "id": 3190113,
+  "tags": {
+    "from": "向塘西",
+    "name": "向西A3线;向西B3线",
+    "name:zh": "向西A3线;向西B3线",
+    "network": "中国铁路",
+    "ref": "1670;1679",
+    "route": "railway",
+    "to": "潭岗",
+    "type": "route"
+  }
+},
+{
+  "type": "relation",
+  "id": 3190154,
+  "tags": {
+    "name": "向塘枢纽附近线路",
+    "name:zh": "向塘枢纽附近线路",
+    "network": "中国铁路",
+    "route": "railway",
+    "type": "route"
+  }
+},
+{
+  "type": "relation",
+  "id": 3200434,
+  "tags": {
+    "distance": "813",
+    "from": "合肥北城",
+    "gauge": "1435",
+    "name": "合福高速线",
+    "name:de": "SFS Hefei-Fuzhou",
+    "name:en": "Hefu High-Speed Line",
+    "name:fr": "LGV Hefei - Fuzhou",
+    "name:ja": "合福旅客専用線",
+    "name:ko": "허푸 고속철도",
+    "name:nan": "Ha̍p-hok-kheh-ūn-tsuan-suànn",
+    "name:zh": "合福高速线",
+    "name:zh-Hans": "合福高速线",
+    "name:zh-Hant": "合福高速線",
+    "network": "中国铁路",
+    "ref": "3047",
+    "route": "railway",
+    "start_date": "2015-06-28",
+    "to": "福州",
+    "type": "route",
+    "wikidata": "Q640083",
+    "wikipedia": "zh:合福客运专线"
+  }
+},
+{
+  "type": "relation",
+  "id": 3203608,
+  "tags": {
+    "from": "张家山",
+    "name": "张塘线",
+    "name:zh": "张塘线",
+    "network": "中国铁路",
+    "ref": "0668",
+    "route": "railway",
+    "to": "上塘",
+    "type": "route"
+  }
+},
+{
+  "type": "relation",
+  "id": 3203638,
+  "tags": {
+    "alt_name": "八建线",
+    "from": "董家线路所",
+    "name": "张建线",
+    "name:zh": "张建线",
+    "network": "中国铁路",
+    "operator": "中国铁路",
+    "operator:en": "China Railway",
+    "operator:wikidata": "Q1073489",
+    "operator:zh": "中国铁路",
+    "ref": "0669",
+    "route": "railway",
+    "to": "建山",
+    "type": "route"
+  }
+},
+{
+  "type": "relation",
+  "id": 3211718,
+  "tags": {
+    "from": "乐平市",
+    "name": "乐德线",
+    "network": "中国铁路",
+    "operator": "中国铁路",
+    "operator:en": "China Railway",
+    "operator:wikidata": "Q1073489",
+    "operator:zh": "中国铁路",
+    "ref": "0642",
+    "route": "railway",
+    "to": "香屯",
+    "type": "route",
+    "wikidata": "Q10878400",
+    "wikipedia": "zh:乐德铁路"
+  }
+},
+{
+  "type": "relation",
+  "id": 3234921,
+  "tags": {
+    "alt_name:en": "Boketu - Ta'erqi Railway",
+    "from": "沟口",
+    "name": "博林线",
+    "name:en": "Bolin Railway",
+    "name:zh": "博林线",
+    "network": "中国铁路",
+    "operator": "中国铁路哈尔滨局集团有限公司",
+    "operator:en": "China Railway Harbin Group",
+    "operator:wikidata": "Q10922014",
+    "operator:zh": "中国铁路哈尔滨局集团有限公司",
+    "ref": "0109",
+    "route": "railway",
+    "to": "塔尔气",
+    "type": "route",
+    "wikidata": "Q10909495",
+    "wikipedia": "zh:博林铁路"
+  }
+},
+{
+  "type": "relation",
+  "id": 3246605,
+  "tags": {
+    "from": "南京南",
+    "name": "宁杭高速线",
+    "name:en": "Nanjing–Hangzhou Passenger Railway",
+    "name:ja": "寧杭高速鉄道",
+    "name:ja-Hira": "ねいこうこうそくてつどう",
+    "network": "中国铁路",
+    "operator": "中国铁路",
+    "operator:en": "China Railway",
+    "operator:wikidata": "Q1073489",
+    "operator:zh": "中国铁路",
+    "owner": "宁杭铁路客运专线有限责任公司",
+    "ref": "3026",
+    "route": "railway",
+    "to": "杭州东",
+    "type": "route",
+    "wikidata": "Q199194",
+    "wikipedia": "zh:宁杭客运专线"
+  }
+},
+{
+  "type": "relation",
+  "id": 3284139,
+  "tags": {
+    "from": "漯河",
+    "name": "漯阜线",
+    "name:en": "Luohe-Fuyang Railway",
+    "name:zh": "漯阜线",
+    "network": "中国铁路",
+    "owner": "漯阜铁路有限责任公司",
+    "ref": "2603",
+    "route": "railway",
+    "to": "阜阳北",
+    "type": "route",
+    "wikipedia": "zh:漯阜铁路"
+  }
+},
+{
+  "type": "relation",
+  "id": 3293013,
+  "tags": {
+    "alt_name:en": "Liling-Chaling Railway",
+    "from": "醴陵",
+    "name": "醴茶线",
+    "name:en": "Licha Railway",
+    "name:zh": "醴茶线",
+    "network": "中国铁路",
+    "operator": "中国铁路广州局集团有限公司",
+    "ref": "0703",
+    "route": "railway",
+    "source": "https://www.sohu.com/a/374794020_120168557",
+    "to": "茶陵西",
+    "type": "route"
+  }
+},
+{
+  "type": "relation",
+  "id": 3299882,
+  "tags": {
+    "description": "248 km long line connecting Weizhangzi with Tashan",
+    "from": "魏杖子",
+    "name": "魏塔线",
+    "name:en": "Weizhangzi–Tashan Railway",
+    "name:zh": "魏塔线",
+    "network": "中国铁路",
+    "open_date": "1974-01-01",
+    "ref": "0268",
+    "route": "railway",
+    "to": "塔山",
+    "type": "route",
+    "wikidata": "Q17035953",
+    "wikipedia": "zh:魏塔铁路"
+  }
+},
+{
+  "type": "relation",
+  "id": 3302487,
+  "tags": {
+    "from": "水家湖",
+    "name": "水蚌线",
+    "name:en": "Shuijiahu–Bengbu Railway",
+    "name:zh": "水蚌线",
+    "network": "中国铁路",
+    "ref": "0602",
+    "route": "railway",
+    "to": "蚌埠东",
+    "type": "route",
+    "wikidata": "Q11130552",
+    "wikipedia": "zh:水蚌铁路"
+  }
+},
+{
+  "type": "relation",
+  "id": 3324515,
+  "tags": {
+    "alt_name": "赣韶铁路",
+    "from": "赣州国际港",
+    "name": "赣韶线",
+    "name:en": "Ganzhou–Shaoguan railway",
+    "name:zh": "赣韶线",
+    "network": "中国铁路",
+    "operator": "中国铁路",
+    "operator:en": "China Railway",
+    "operator:wikidata": "Q1073489",
+    "operator:zh": "中国铁路",
+    "ref": "0069",
+    "route": "railway",
+    "to": "韶关东",
+    "type": "route",
+    "wikidata": "Q15926103",
+    "wikipedia": "zh:赣韶铁路"
+  }
+},
+{
+  "type": "relation",
+  "id": 3442326,
+  "tags": {
+    "electrified": "contact_line",
+    "from": "程家庄",
+    "maxspeed": "120",
+    "name": "兖石线",
+    "name:en": "Yanshi Line",
+    "network": "中国铁路",
+    "operator": "中国铁路",
+    "operator:en": "China Railway",
+    "operator:wikidata": "Q1073489",
+    "operator:zh": "中国铁路",
+    "ref": "0528",
+    "route": "railway",
+    "to": "日照",
+    "type": "route",
+    "usage": "main",
+    "wikidata": "Q8049011",
+    "wikipedia": "zh:兖石铁路"
+  }
+},
+{
+  "type": "relation",
+  "id": 3453564,
+  "tags": {
+    "name": "坪岚线",
+    "network": "中国铁路",
+    "operator": "山东高速轨道交通集团有限公司岚山管理处",
+    "owner": "山东高速轨道交通集团有限公司",
+    "route": "railway",
+    "type": "route",
+    "usage": "branch"
+  }
+},
+{
+  "type": "relation",
+  "id": 3453759,
+  "tags": {
+    "electrified": "yes",
+    "from": "枣庄西",
+    "name": "枣临线",
+    "network": "中国铁路",
+    "operator": "中国铁路济南局集团有限公司",
+    "owner": "枣临铁路有限责任公司",
+    "ref": "0516",
+    "route": "railway",
+    "to": "朱保",
+    "type": "route"
+  }
+},
+{
+  "type": "relation",
+  "id": 3477112,
+  "tags": {
+    "alt_name:en": "Guizhou-Guangxi Railway",
+    "from": "龙里",
+    "name": "黔桂线",
+    "name:en": "Qiangui Railway",
+    "name:zh": "黔桂线",
+    "network": "中国铁路",
+    "ref": "0081",
+    "route": "railway",
+    "to": "柳州",
+    "type": "route",
+    "wikipedia": "zh:黔桂铁路"
+  }
+},
+{
+  "type": "relation",
+  "id": 3498767,
+  "tags": {
+    "alt_name:en": "Litang - Qinzhou Railway",
+    "from": "沙江",
+    "name": "黎钦铁路",
+    "name:en": "Liqin Railway",
+    "network": "中国铁路",
+    "operator": "中国铁路",
+    "operator:en": "China Railway",
+    "operator:wikidata": "Q1073489",
+    "operator:zh": "中国铁路",
+    "owner": "广西沿海铁路股份有限公司",
+    "ref": "2752",
+    "route": "railway",
+    "to": "钦州东",
+    "type": "route",
+    "wikipedia": "en:Litang–Qinzhou Railway"
+  }
+},
+{
+  "type": "relation",
+  "id": 3710053,
+  "tags": {
+    "alt_name": "宁安客专;宁安高铁;宁安城际铁路;宁安高速铁路",
+    "from": "南京南",
+    "name": "宁安客运专线",
+    "network": "中国铁路",
+    "operator": "中国铁路",
+    "operator:en": "China Railway",
+    "operator:wikidata": "Q1073489",
+    "operator:zh": "中国铁路",
+    "owner": "宁安铁路有限责任公司",
+    "ref": "3053",
+    "route": "railway",
+    "to": "安庆",
+    "type": "route",
+    "wikidata": "Q6963703",
+    "wikipedia": "zh:宁安客运专线"
+  }
+},
+{
+  "type": "relation",
+  "id": 3895321,
+  "tags": {
+    "alt_name:en": "Houma–Yueshan Railway",
+    "from": "侯马北",
+    "name": "侯月线",
+    "name:en": "Houyue Line",
+    "name:zh": "侯月线",
+    "network": "中国铁路",
+    "owner:note": "侯马北至嘉峰属大秦铁路股份有限公司",
+    "ref": "0035",
+    "route": "railway",
+    "to": "水运村线路所",
+    "type": "route",
+    "wikipedia": "en:Houma–Yueshan Railway"
+  }
+},
+{
+  "type": "relation",
+  "id": 3924206,
+  "tags": {
+    "from": "衢州",
+    "name": "衢九线",
+    "name:zh": "衢九线",
+    "network": "中国铁路",
+    "operator": "中国铁路",
+    "operator:en": "China Railway",
+    "operator:wikidata": "Q1073489",
+    "operator:zh": "中国铁路",
+    "ref": "0091",
+    "route": "railway",
+    "to": "九江",
+    "type": "route",
+    "wikidata": "Q10878888",
+    "wikipedia": "zh:衢九铁路"
+  }
+},
+{
+  "type": "relation",
+  "id": 3994619,
+  "tags": {
+    "from": "东都",
+    "name": "东平铁路",
+    "network": "中国铁路",
+    "operator": "中国铁路济南局集团有限公司",
+    "owner": "东平铁路有限责任公司",
+    "ref": "0515",
+    "route": "railway",
+    "to": "平邑",
+    "type": "route",
+    "usage": "industrial",
+    "wikidata": "Q5295858",
+    "wikipedia": "zh:东平铁路"
+  }
+},
+{
+  "type": "relation",
+  "id": 4004782,
+  "tags": {
+    "alt_name": "新兖铁路",
+    "from": "新乡",
+    "name": "新兖线",
+    "name:en": "Xinyan Railway",
+    "name:zh": "新兖线",
+    "network": "中国铁路",
+    "operator": "中国铁路总公司",
+    "ref": "0041",
+    "route": "railway",
+    "to": "兖州北",
+    "type": "route"
+  }
+},
+{
+  "type": "relation",
+  "id": 4207852,
+  "tags": {
+    "alt_name": "达成铁路",
+    "from": "三汇镇",
+    "name": "达成线",
+    "name:en": "Dacheng Railway",
+    "network": "中国铁路",
+    "operator": "中国铁路",
+    "operator:en": "China Railway",
+    "operator:wikidata": "Q1073489",
+    "operator:zh": "中国铁路",
+    "owner": "达成铁路有限责任公司",
+    "ref": "0816",
+    "route": "railway",
+    "to": "龙潭寺",
+    "type": "route",
+    "wikidata": "Q4422342",
+    "wikipedia": "zh:达成铁路"
+  }
+},
+{
+  "type": "relation",
+  "id": 4264534,
+  "tags": {
+    "alt_name": "嘉阳小火车;嘉陽小火車及芭石窄軌鐵路",
+    "gauge": "762",
+    "name": "芭石铁路",
+    "name:de": "Bahnstrecke Shixi - Huangcunjing",
+    "name:en": "Jiayang Coal Railway",
+    "name:zh": "芭石铁路",
+    "network": "中国铁路",
+    "railway": "narrow_gauge",
+    "route": "railway",
+    "type": "route",
+    "wikidata": "Q803209",
+    "wikipedia": "zh:嘉陽小火車及芭石窄軌鐵路"
+  }
+},
+{
+  "type": "relation",
+  "id": 4266587,
+  "tags": {
+    "alt_name": "前抚线",
+    "from": "前进镇",
+    "gauge": "1435",
+    "length": "169.4 km",
+    "name": "前抚线",
+    "name:en": "Qianfu Railway",
+    "name:ja": "前撫線",
+    "name:zh": "前抚线",
+    "name:zh-Hant": "前撫綫",
+    "network": "中国铁路",
+    "operator": "中国铁路哈尔滨局集团有限公司",
+    "operator:en": "China Railway Harbin Group",
+    "operator:wikidata": "Q10922014",
+    "operator:zh": "中国铁路哈尔滨局集团有限公司",
+    "ref": "0182",
+    "route": "railway",
+    "to": "抚远",
+    "type": "route",
+    "wikidata": "Q10898900",
+    "wikipedia": "zh:前抚铁路"
+  }
+},
+{
+  "type": "relation",
+  "id": 4520971,
+  "tags": {
+    "from": "蓝村",
+    "name": "蓝烟线",
+    "name:en": "Lancun-Yantai Railway",
+    "network": "中国铁路",
+    "ref": "0502",
+    "route": "railway",
+    "to": "烟台",
+    "type": "route"
+  }
+},
+{
+  "type": "relation",
+  "id": 4520976,
+  "tags": {
+    "from": "青岛北",
+    "name": "青荣城际铁路",
+    "name:de": "SFS Qingdao-Rongcheng",
+    "name:en": "Qingrong Intercity Line",
+    "name:zh": "青荣城际铁路",
+    "network": "中国铁路",
+    "owner": "青荣城际铁路有限责任公司",
+    "ref": "3038",
+    "route": "railway",
+    "to": "荣成",
+    "type": "route",
+    "wikidata": "Q15902987",
+    "wikipedia": "zh:青荣城际铁路"
+  }
+},
+{
+  "type": "relation",
+  "id": 4520999,
+  "tags": {
+    "from": "桃村",
+    "name": "桃威线",
+    "name:en": "Taocun-Weihai Railway",
+    "name:zh": "桃威线",
+    "network": "中国铁路",
+    "owner": "威海市地方铁路事业发展中心",
+    "ref": "1999",
+    "route": "railway",
+    "to": "威海",
+    "type": "route",
+    "wikidata": "Q15904651",
+    "wikipedia": "zh:桃威铁路"
+  }
+},
+{
+  "type": "relation",
+  "id": 4521002,
+  "tags": {
+    "from": "西陌堂线路所",
+    "name": "青烟直通线",
+    "network": "中国铁路",
+    "owner": "青荣城际铁路有限责任公司",
+    "ref": "0518",
+    "route": "railway",
+    "to": "烟台",
+    "type": "route"
+  }
+},
+{
+  "type": "relation",
+  "id": 4523531,
+  "tags": {
+    "from": "海天",
+    "name": "海青铁路",
+    "network": "中国铁路",
+    "operator": "中国铁路",
+    "operator:en": "China Railway",
+    "operator:wikidata": "Q1073489",
+    "operator:zh": "中国铁路",
+    "owner": "海青铁路有限责任公司",
+    "ref": "0540",
+    "route": "railway",
+    "to": "芝兰庄",
+    "type": "route"
+  }
+},
+{
+  "type": "relation",
+  "id": 4523532,
+  "tags": {
+    "from": "大家洼",
+    "name": "大莱龙铁路",
+    "network": "中国铁路",
+    "owner": "山东大莱龙铁路有限责任公司",
+    "route": "railway",
+    "to": "龙口",
+    "type": "route"
+  }
+},
+{
+  "type": "relation",
+  "id": 4523537,
+  "tags": {
+    "from": "青州市南",
+    "name": "益羊线",
+    "name:en": "Yiyang Line",
+    "network": "中国铁路",
+    "operator": "山东高速轨道交通集团有限公司益羊铁路管理处",
+    "owner": "山东高速轨道交通集团有限公司",
+    "ref": "33516",
+    "route": "railway",
+    "to": "大家洼",
+    "type": "route",
+    "wikidata": "Q15925043",
+    "wikipedia": "zh:益羊铁路"
+  }
+},
+{
+  "type": "relation",
+  "id": 4525362,
+  "tags": {
+    "from": "胶州",
+    "name": "胶黄铁路",
+    "network": "中国铁路",
+    "ref": "0514",
+    "route": "railway",
+    "to": "黄岛",
+    "type": "route"
+  }
+},
+{
+  "type": "relation",
+  "id": 4552429,
+  "tags": {
+    "from": "赣县",
+    "loc_name": "赣龙铁路扩能改造工程",
+    "name": "赣瑞龙线",
+    "network": "中国铁路",
+    "operator": "中国铁路",
+    "operator:en": "China Railway",
+    "operator:wikidata": "Q1073489",
+    "operator:zh": "中国铁路",
+    "owner": "赣龙复线铁路有限责任公司",
+    "ref": "3055",
+    "route": "railway",
+    "to": "龙岩",
+    "type": "route",
+    "wikidata": "Q17498878",
+    "wikipedia": "zh:赣瑞龙铁路"
+  }
+},
+{
+  "type": "relation",
+  "id": 4607550,
+  "tags": {
+    "alt_name": "吉衡铁路",
+    "from": "吉安南",
+    "name": "吉衡线",
+    "name:en": "Ji'an–Hengyang Railway",
+    "name:nan": "Kiat-hîng-suann",
+    "name:zh": "吉衡线",
+    "name:zh-Hans": "吉衡线",
+    "name:zh-Hant": "吉衡線",
+    "network": "中国铁路",
+    "operator": "中国铁路",
+    "operator:en": "China Railway",
+    "operator:wikidata": "Q1073489",
+    "operator:zh": "中国铁路",
+    "ref": "0068",
+    "route": "railway",
+    "to": "长塘线路所",
+    "type": "route",
+    "wikidata": "Q15943014",
+    "wikipedia": "zh:吉衡铁路"
+  }
+},
+{
+  "type": "relation",
+  "id": 4638419,
+  "tags": {
+    "from": "肖马杨线路所",
+    "name": "武九客专线",
+    "name:de": "Wuhan–Jiujiang Linie",
+    "name:en": "Wuhan–Jiujiang PDL",
+    "network": "中国铁路",
+    "operator": "中国铁路",
+    "operator:en": "China Railway",
+    "operator:wikidata": "Q1073489",
+    "operator:zh": "中国铁路",
+    "ref": "3033",
+    "route": "railway",
+    "to": "K23线路所",
+    "type": "route"
+  }
+},
+{
+  "type": "relation",
+  "id": 4868613,
+  "tags": {
+    "alt_name": "渝万城际铁路",
+    "from": "重庆北",
+    "highspeed": "yes",
+    "name": "渝万高铁",
+    "name:en": "Chongqing–Wanzhou High-Speed Railway",
+    "name:zh": "渝万高铁",
+    "network": "中国铁路",
+    "ref": "3063",
+    "route": "railway",
+    "to": "万州北",
+    "type": "route",
+    "wikidata": "Q15912446",
+    "wikipedia": "zh:渝万城际铁路"
+  }
+},
+{
+  "type": "relation",
+  "id": 6825295,
+  "tags": {
+    "alt_name": "晋豫鲁铁路;晋中南铁路;山西中南部铁路通道",
+    "description": "中国东西部的重要煤炭资源运输通道，第一条按30吨重载铁路标准建设的铁路",
+    "from": "瓦塘",
+    "name": "瓦日线",
+    "name:de": "Bahnstrecke Watang–Rizhao",
+    "name:en": "Watang–Rizhao Railway",
+    "name:zh": "瓦日线",
+    "network": "中国铁路",
+    "operator": "中国铁路总公司",
+    "ref": "0097",
+    "route": "railway",
+    "start_date": "2014-12-30",
+    "to": "日照南",
+    "type": "route",
+    "wikidata": "Q19840754",
+    "wikipedia": "zh:瓦日铁路"
+  }
+},
+{
+  "type": "relation",
+  "id": 7047172,
+  "tags": {
+    "from": "郑州东",
+    "name": "郑万高速铁路",
+    "name:de": "SFS Zhengzhou-Wanzhou",
+    "name:en": "Zhengzhou–Wanzhou High-Speed Railway",
+    "name:zh": "郑万高速铁路",
+    "network": "中国铁路",
+    "operator": "CNH",
+    "ref": "3063",
+    "route": "railway",
+    "to": "万州北",
+    "type": "route",
+    "wikipedia": "en:Zhengzhou–Wanzhou High-Speed Railway",
+    "wikipedia:zh": "zh:郑万高速铁路"
+  }
+},
+{
+  "type": "relation",
+  "id": 7047173,
+  "tags": {
+    "alt_name": "徐盐高铁",
+    "from": "徐州东",
+    "length": "314",
+    "name": "徐盐客专线",
+    "name:en": "Xuzhou–Yancheng High-Speed Railway",
+    "name:zh": "徐盐客专线",
+    "network": "中国铁路",
+    "operator": "中国铁路",
+    "operator:en": "China Railway",
+    "operator:wikidata": "Q1073489",
+    "operator:zh": "中国铁路",
+    "ref": "3083",
+    "route": "railway",
+    "to": "盐城",
+    "type": "route",
+    "wikidata": "Q19855724",
+    "wikipedia": "en:Xuzhou–Yancheng Railway",
+    "wikipedia:zh": "zh:徐盐客运专线"
+  }
+},
+{
+  "type": "relation",
+  "id": 7047174,
+  "tags": {
+    "alt_name": "连镇客运专线;连镇高铁;连淮扬镇铁路",
+    "from": "董集",
+    "name": "连镇客专线",
+    "name:en": "Lianzhen Passenger Line",
+    "name:ja": "連鎮高速鉄道",
+    "name:zh": "连镇客专线",
+    "network": "中国铁路",
+    "operator": "中国铁路",
+    "ref": "3089",
+    "route": "railway",
+    "to": "丹徒",
+    "type": "route",
+    "wikipedia": "en:Lianyungang–Zhenjiang Railway",
+    "wikipedia:zh": "zh:连镇客运专线"
+  }
+},
+{
+  "type": "relation",
+  "id": 7047175,
+  "tags": {
+    "from": "肥东",
+    "name": "合杭高速线",
+    "name:de": "SFS Shangqiu–Hefei–Hangzhou",
+    "name:en": "Shangqiu–Hefei–Hangzhou High-Speed Railway",
+    "name:zh": "合杭高速线",
+    "name:zh-Hant": "合杭高速線",
+    "network": "中国铁路",
+    "operator": "中国铁路",
+    "operator:en": "China Railway",
+    "operator:wikidata": "Q1073489",
+    "operator:zh": "中国铁路",
+    "ref": "3096",
+    "route": "railway",
+    "to": "桐庐东",
+    "type": "route",
+    "wikidata": "Q15914425",
+    "wikipedia": "en:Shangqiu–Hangzhou high-speed railway",
+    "wikipedia:zh": "zh:商合杭高速铁路"
+  }
+},
+{
+  "type": "relation",
+  "id": 7047176,
+  "tags": {
+    "from": "哈尔滨",
+    "name": "哈牡客专线",
+    "name:en": "Harbin–Mudanjiang High–Speed Railway",
+    "name:zh": "哈牡客专线",
+    "network": "中国铁路",
+    "operator": "中国铁路哈尔滨局集团有限公司",
+    "operator:en": "China Railway Harbin Group",
+    "operator:wikidata": "Q10922014",
+    "operator:zh": "中国铁路哈尔滨局集团有限公司",
+    "owner": "黑龙江铁路发展集团有限公司",
+    "ref": "3073",
+    "route": "railway",
+    "start_date": "2018-12-25",
+    "to": "牡丹江",
+    "type": "route",
+    "wikidata": "Q10922181",
+    "wikipedia": "en:Harbin–Mudanjiang Intercity Railway",
+    "wikipedia:zh": "zh:哈牡客运专线"
+  }
+},
+{
+  "type": "relation",
+  "id": 7742413,
+  "tags": {
+    "from": "青岛北",
+    "name": "青连铁路",
+    "network": "中国铁路",
+    "ref": "3079",
+    "route": "railway",
+    "to": "连云港",
+    "type": "route"
+  }
+},
+{
+  "type": "relation",
+  "id": 8352155,
+  "tags": {
+    "from": "沈阳",
+    "name": "沈山线",
+    "network": "中国铁路",
+    "operator": "中国铁路",
+    "operator:en": "China Railway",
+    "operator:wikidata": "Q1073489",
+    "operator:zh": "中国铁路",
+    "ref": "0206",
+    "route": "railway",
+    "to": "山海关",
+    "type": "route",
+    "wikidata": "Q11138220",
+    "wikipedia": "zh:沈山铁路"
+  }
+},
+{
+  "type": "relation",
+  "id": 8387288,
+  "tags": {
+    "from": "田王",
+    "name": "田灞联络线",
+    "network": "中国铁路",
+    "operator": "中国铁路",
+    "operator:en": "China Railway",
+    "operator:wikidata": "Q1073489",
+    "operator:zh": "中国铁路",
+    "ref": "1444",
+    "route": "railway",
+    "to": "灞桥",
+    "type": "route"
+  }
+},
+{
+  "type": "relation",
+  "id": 9197919,
+  "tags": {
+    "from": "张郭",
+    "name": "日兰高速线",
+    "name:de": "SFS Rizhao-Lankao",
+    "name:en": "Rilan High-Speed Line",
+    "network": "中国铁路",
+    "operator": "中国铁路济南局集团有限公司",
+    "owner": "鲁南高速铁路有限公司",
+    "ref": "3090",
+    "route": "railway",
+    "to": "兰考南",
+    "type": "route",
+    "via": "张郭;日照西;历家寨;莒南北;临沂北;费县北;泗水南;曲阜东",
+    "wikidata": "Q28796020",
+    "wikipedia": "zh:日兰高速铁路"
+  }
+},
+{
+  "type": "relation",
+  "id": 9405634,
+  "tags": {
+    "alt_name:en": "Guangzhou-Shenzhen-Hong Kong Highspeed Line",
+    "from": "广州南",
+    "name": "广深港高速线 廣深港高速綫 Guangshengang Highspeed Line",
+    "name:en": "Guangshengang Highspeed Line",
+    "name:nan": "Kńg-Tshim-Káng-ko-sok-thih-lōo (Hiòng-Kńg-tsiu)",
+    "name:yue": "廣深港高速綫",
+    "name:zh": "广深港高速线",
+    "name:zh-Hans": "广深港高速线",
+    "name:zh-Hans-CN": "广深港高速线",
+    "name:zh-Hant": "廣深港高速綫",
+    "name:zh-Hant-HK": "廣深港高速綫",
+    "network": "中国铁路",
+    "owner:note": "广州南（不含）至香港边界属广深港客运专线有限责任公司，香港边界（不含）至香港西九龙属香港九广铁路公司",
+    "ref": "3021",
+    "route": "railway",
+    "to": "香港西九龙 香港西九龍 Hong Kong West Kowloon",
+    "type": "route",
+    "wikidata": "Q910209",
+    "wikipedia": "zh:廣深港高速鐵路"
+  }
+},
+{
+  "type": "relation",
+  "id": 10259709,
+  "tags": {
+    "alt_name": "峨广铁路",
+    "description:en": "Chengkun Railway double track Yangang to Guangtong North section",
+    "from": "燕岗",
+    "name": "峨广线",
+    "name:en": "Emei-Guangtong Railway",
+    "network": "中国铁路",
+    "operator": "中国铁路",
+    "operator:en": "China Railway",
+    "operator:wikidata": "Q1073489",
+    "operator:zh": "中国铁路",
+    "railway:traffic_mode": "mixed",
+    "ref": "0084",
+    "route": "railway",
+    "to": "广通北",
+    "tracks": "2",
+    "type": "route",
+    "wikidata": "Q109658267",
+    "wikipedia": "zh:峨广铁路"
+  }
+},
+{
+  "type": "relation",
+  "id": 10627959,
+  "tags": {
+    "from": "上海虹桥",
+    "highspeed": "yes",
+    "maxspeed": "300",
+    "name": "沪昆高速线",
+    "name:de": "SFS Shanghai - Kunming",
+    "name:en": "Shanghai–Kunming high-speed railway",
+    "name:fr": "Ligne haute vitesse Kunming - Shanghai",
+    "name:ja": "滬昆旅客専用線",
+    "name:ko": "후쿤 고속철도",
+    "name:nan": "Hōo-khun-ko-sok-suann",
+    "name:zh": "沪昆高速线",
+    "name:zh-Hans": "沪昆高速线",
+    "name:zh-Hant": "滬昆高速線",
+    "network": "中国铁路",
+    "official_name": "沪昆高速线",
+    "operator": "中国铁路",
+    "operator:en": "China Railway",
+    "operator:wikidata": "Q1073489",
+    "operator:zh": "中国铁路",
+    "passenger_lines": "2",
+    "railway:traffic_mode": "passenger",
+    "ref": "3008",
+    "route": "railway",
+    "to": "昆明南",
+    "type": "route",
+    "usage": "main",
+    "wikidata": "Q846524",
+    "wikipedia": "zh:沪昆高速铁路"
+  }
+},
+{
+  "type": "relation",
+  "id": 10632175,
+  "tags": {
+    "from": "金山园区",
+    "name": "浦东线",
+    "network": "中国铁路",
+    "owner": "上海浦东铁路发展有限公司",
+    "ref": "0682",
+    "route": "railway",
+    "to": "四团",
+    "type": "route",
+    "wikipedia": "zh:浦东线"
+  }
+},
+{
+  "type": "relation",
+  "id": 10632184,
+  "tags": {
+    "from": "四团",
+    "name": "芦潮港线",
+    "name:zh": "芦潮港线",
+    "name:zh-Hans": "芦潮港线",
+    "name:zh-Hant": "蘆潮港線",
+    "network": "中国铁路",
+    "operator": "中国铁路",
+    "operator:en": "China Railway",
+    "operator:wikidata": "Q1073489",
+    "operator:zh": "中国铁路",
+    "owner": "上海铁路集装箱中心站发展有限公司",
+    "ref": "1665",
+    "route": "railway",
+    "to": "芦潮港",
+    "type": "route"
+  }
+},
+{
+  "type": "relation",
+  "id": 10632442,
+  "tags": {
+    "from": "双水",
+    "name": "六盘水南环线",
+    "network": "中国铁路",
+    "ref": "1822",
+    "route": "railway",
+    "to": "马嘎",
+    "type": "route"
+  }
+},
+{
+  "type": "relation",
+  "id": 10884548,
+  "tags": {
+    "from": "格尔木河线路所",
+    "name": "格库线",
+    "network": "中国铁路",
+    "operator": "中国铁路",
+    "operator:en": "China Railway",
+    "operator:wikidata": "Q1073489",
+    "operator:zh": "中国铁路",
+    "ref": "4094",
+    "route": "railway",
+    "to": "库尔勒",
+    "type": "route"
+  }
+},
+{
+  "type": "relation",
+  "id": 11530301,
+  "tags": {
+    "distance": "139",
+    "from": "北海",
+    "name": "北海-防城港动车",
+    "network": "中国铁路",
+    "operator": "中国铁路南宁局集团有限公司",
+    "public_transport:version": "2",
+    "route": "train",
+    "start_date": "2021-04-10",
+    "to": "防城港",
+    "type": "route"
+  }
+},
+{
+  "type": "relation",
+  "id": 11534302,
+  "tags": {
+    "name": "宅羊线",
+    "name:en": "Zhaiyang Line",
+    "network": "中国铁路",
+    "operator": "山东高速轨道交通集团有限公司益羊铁路管理处",
+    "owner": "山东高速轨道交通集团有限公司",
+    "route": "railway",
+    "type": "route",
+    "wikidata": "Q15925043",
+    "wikipedia": "zh:益羊铁路"
+  }
+},
+{
+  "type": "relation",
+  "id": 11578775,
+  "tags": {
+    "from": "珞璜南",
+    "name": "重庆东环线",
+    "name:en": "Chongqing East Loop Line",
+    "name:zh": "重庆东环线",
+    "network": "中国铁路",
+    "operator": "中国铁路",
+    "operator:en": "China Railway",
+    "operator:wikidata": "Q1073489",
+    "operator:zh": "中国铁路",
+    "ref": "0810",
+    "route": "railway",
+    "to": "磨心坡",
+    "type": "route"
+  }
+},
+{
+  "type": "relation",
+  "id": 11584670,
+  "tags": {
+    "from": "嫩江",
+    "name": "嫩林线",
+    "name:en": "Fuyu-Xilinji Railway",
+    "name:zh": "嫩林线",
+    "network": "中国铁路",
+    "operator": "中国铁路哈尔滨局集团有限公司",
+    "operator:en": "China Railway Harbin Group",
+    "operator:wikidata": "Q10922014",
+    "operator:zh": "中国铁路哈尔滨局集团有限公司",
+    "ref": "0104",
+    "route": "railway",
+    "to": "古莲",
+    "type": "route",
+    "wikidata": "Q6991631",
+    "wikipedia": "zh:嫩林铁路"
+  }
+},
+{
+  "type": "relation",
+  "id": 11631593,
+  "tags": {
+    "from": "沈阳北",
+    "name": "沈大高速线",
+    "name:zh-Hant": "瀋大高速線",
+    "network": "中国铁路",
+    "operator": "中国铁路",
+    "operator:en": "China Railway",
+    "operator:wikidata": "Q1073489",
+    "operator:zh": "中国铁路",
+    "owner": "哈大铁路客运专线有限责任公司",
+    "ref": "3019",
+    "route": "railway",
+    "to": "大连北",
+    "type": "route"
+  }
+},
+{
+  "type": "relation",
+  "id": 11646890,
+  "tags": {
+    "alt_name": "白和铁路",
+    "from": "长白山",
+    "name": "白和线",
+    "name:zh": "白和线",
+    "network": "中国铁路",
+    "operator": "中国铁路",
+    "operator:en": "China Railway",
+    "operator:wikidata": "Q1073489",
+    "operator:zh": "中国铁路",
+    "ref": "0296",
+    "route": "railway",
+    "to": "和龙",
+    "type": "route",
+    "wikidata": "Q15931390",
+    "wikipedia": "zh:白和铁路"
+  }
+},
+{
+  "type": "relation",
+  "id": 11897406,
+  "tags": {
+    "from": "图们",
+    "name": "图珲线",
+    "name:en": "Tuhun Line",
+    "name:zh": "图珲线",
+    "name:zh-Hans": "图珲线",
+    "name:zh-Hant": "圖琿線",
+    "network": "中国铁路",
+    "operator": "吉林省东北亚铁路集团股份有限公司",
+    "owner": "中国铁路",
+    "route": "railway",
+    "to": "珲春南",
+    "type": "route",
+    "wikidata": "Q15932623",
+    "wikipedia": "zh:图珲铁路"
+  }
+},
+{
+  "type": "relation",
+  "id": 11933714,
+  "tags": {
+    "from": "辽宁朝阳",
+    "name": "朝凌高速线",
+    "name:en": "Chaoyang–Linghai High-Speed Railway",
+    "name:zh": "朝凌高速线",
+    "network": "中国铁路",
+    "operator": "中国铁路",
+    "operator:en": "China Railway",
+    "operator:wikidata": "Q1073489",
+    "operator:zh": "中国铁路",
+    "ref": "3097",
+    "route": "railway",
+    "to": "凌海南",
+    "type": "route",
+    "wikidata": "Q97350261",
+    "wikipedia": "zh:朝凌高速铁路"
+  }
+},
+{
+  "type": "relation",
+  "id": 12265072,
+  "tags": {
+    "from": "北京丰台",
+    "name": "京广高速线",
+    "name:de": "SFS Beijing - Guangzhou",
+    "name:en": "Beijing–Guangzhou High-Speed Line",
+    "name:zh": "京广高速线",
+    "name:zh-Hans": "京广高速线",
+    "network": "中国铁路",
+    "operator": "中国铁路",
+    "operator:en": "China Railway",
+    "operator:wikidata": "Q1073489",
+    "operator:zh": "中国铁路",
+    "ref": "3001",
+    "route": "railway",
+    "start_date": "2009-12-26",
+    "to": "广州南",
+    "type": "route",
+    "wikidata": "Q22712677",
+    "wikipedia": "zh:京广高速铁路"
+  }
+},
+{
+  "type": "relation",
+  "id": 12567446,
+  "tags": {
+    "distance": "139",
+    "from": "防城港北",
+    "name": "防城港-北海动车",
+    "network": "中国铁路",
+    "operator": "中国铁路南宁局集团有限公司",
+    "public_transport:version": "2",
+    "route": "train",
+    "start_date": "2021-04-10",
+    "to": "北海",
+    "type": "route"
+  }
+},
+{
+  "type": "relation",
+  "id": 12567447,
+  "tags": {
+    "distance": "139",
+    "name": "北海-防城港动车",
+    "network": "中国铁路",
+    "note": "2021年4月10日起，原北防特快停运，由相同经由动车取而代之。",
+    "old_name": "北海-防城港城际特快列车;北防特快;沿海特快",
+    "operator": "中国铁路南宁局集团有限公司",
+    "public_transport:version": "2",
+    "route_master": "train",
+    "start_date": "2021-04-10",
+    "type": "route_master",
+    "wikidata": "Q18110896",
+    "wikipedia": "zh:北海-防城港城际特快列车"
+  }
+},
+{
+  "type": "relation",
+  "id": 12805339,
+  "tags": {
+    "from": "寸滩线路所",
+    "name": "渝熊线",
+    "name:en": "Chongqing–Xiongjia railway",
+    "name:zh": "渝熊线",
+    "network": "中国铁路",
+    "operator": "中国铁路",
+    "operator:en": "China Railway",
+    "operator:wikidata": "Q1073489",
+    "operator:zh": "中国铁路",
+    "ref": "0853",
+    "route": "railway",
+    "to": "熊家线路所",
+    "type": "route"
+  }
+},
+{
+  "type": "relation",
+  "id": 13432928,
+  "tags": {
+    "from": "南定",
+    "name": "南罗线",
+    "network": "中国铁路",
+    "ref": "0510",
+    "route": "railway",
+    "to": "罗家庄",
+    "type": "route"
+  }
+},
+{
+  "type": "relation",
+  "id": 13440770,
+  "tags": {
+    "name": "进港线",
+    "network": "中国铁路",
+    "owner:note": "龙口西至龙口北属山东大莱龙铁路有限责任公司，龙口北(不含)至龙口港属山东高速轨道交通集团有限公司",
+    "route": "railway",
+    "type": "route"
+  }
+},
+{
+  "type": "relation",
+  "id": 13444491,
+  "tags": {
+    "from": "芝罘",
+    "name": "烟荣联络线",
+    "network": "中国铁路",
+    "owner": "青荣城际铁路有限责任公司",
+    "ref": "1540",
+    "route": "railway",
+    "to": "烟台南",
+    "type": "route"
+  }
+},
+{
+  "type": "relation",
+  "id": 13484904,
+  "tags": {
+    "from": "榆次",
+    "name": "南同蒲线",
+    "name:en": "Nantongpu Line",
+    "name:zh": "南同蒲线",
+    "network": "中国铁路",
+    "operator": "中国铁路",
+    "operator:en": "China Railway",
+    "operator:wikidata": "Q1073489",
+    "operator:zh": "中国铁路",
+    "owner:note": "榆次至风陵渡属大秦铁路股份有限公司",
+    "ref": "0033",
+    "route": "railway",
+    "to": "孟塬",
+    "type": "route",
+    "wikidata": "Q5227715",
+    "wikipedia": "zh:同蒲铁路"
+  }
+},
+{
+  "type": "relation",
+  "id": 14078748,
+  "tags": {
+    "from": "东门",
+    "name": "东新联络线",
+    "network": "中国铁路",
+    "operator": "中国铁路哈尔滨局集团有限公司",
+    "operator:en": "China Railway Harbin Group",
+    "operator:wikidata": "Q10922014",
+    "operator:zh": "中国铁路哈尔滨局集团有限公司",
+    "ref": "1120",
+    "route": "railway",
+    "to": "新香坊/路北线路所",
+    "type": "route"
+  }
+},
+{
+  "type": "relation",
+  "id": 14537414,
+  "tags": {
+    "from": "榆树屯",
+    "name": "榆红线",
+    "network": "中国铁路",
+    "operator": "中国铁路哈尔滨局集团有限公司",
+    "operator:en": "China Railway Harbin Group",
+    "operator:wikidata": "Q10922014",
+    "operator:zh": "中国铁路哈尔滨局集团有限公司",
+    "ref": "1102",
+    "route": "railway",
+    "to": "红旗营",
+    "type": "route"
+  }
+},
+{
+  "type": "relation",
+  "id": 14562678,
+  "tags": {
+    "name": "滨绥货线",
+    "network": "中国铁路",
+    "operator": "中国铁路哈尔滨局集团有限公司",
+    "operator:en": "China Railway Harbin Group",
+    "operator:wikidata": "Q10922014",
+    "operator:zh": "中国铁路哈尔滨局集团有限公司",
+    "ref": "0173",
+    "route": "railway",
+    "type": "route"
+  }
+},
+{
+  "type": "relation",
+  "id": 15338392,
+  "tags": {
+    "from": "桥头集站",
+    "name": "合肥铁路采石场专用线",
+    "network": "中国铁路",
+    "route": "railway",
+    "to": "合肥铁路采石场",
+    "type": "route"
+  }
+},
+{
+  "type": "relation",
+  "id": 15587563,
+  "tags": {
+    "name": "彭白铁路",
+    "network": "中国铁路",
+    "route": "railway",
+    "type": "route"
+  }
+},
+{
+  "type": "relation",
+  "id": 15948791,
+  "tags": {
+    "from": "杨园线路所",
+    "name": "沪宁沿江高速线",
+    "network": "中国铁路",
+    "operator": "中国铁路",
+    "operator:en": "China Railway",
+    "operator:wikidata": "Q1073489",
+    "operator:zh": "中国铁路",
+    "ref": "3119",
+    "route": "railway",
+    "to": "南京南",
+    "type": "route"
+  }
+},
+{
+  "type": "relation",
+  "id": 16386306,
+  "tags": {
+    "from": "宣城",
+    "name": "宣绩高速线",
+    "name:ja": "宣績高速線",
+    "name:zh-Hans": "宣绩高速线",
+    "name:zh-Hant": "宣績高速線",
+    "network": "中国铁路",
+    "operator": "中国铁路",
+    "operator:en": "China Railway",
+    "operator:wikidata": "Q1073489",
+    "operator:zh": "中国铁路",
+    "ref": "3129",
+    "route": "railway",
+    "to": "绩溪北",
+    "type": "route"
+  }
+},
+{
+  "type": "relation",
+  "id": 18549628,
+  "tags": {
+    "from": "红岛",
+    "gauge": "1435",
+    "name": "红岛发车线",
+    "network": "中国铁路",
+    "operator": "中国铁路",
+    "operator:en": "China Railway",
+    "operator:wikidata": "Q1073489",
+    "operator:zh": "中国铁路",
+    "ref": "1551",
+    "route": "railway",
+    "to": "疃村线路所",
+    "type": "route",
+    "usage": "main",
+    "voltage": "25000"
+  }
+},
+{
+  "type": "relation",
+  "id": 18575063,
+  "tags": {
+    "name": "港北联络线",
+    "network": "中国铁路",
+    "operator": "中国铁路济南局集团有限公司",
+    "ref": "1518",
+    "route": "railway",
+    "type": "route"
+  }
+},
+{
+  "type": "relation",
+  "id": 18575064,
+  "tags": {
+    "name": "港北联络左线",
+    "network": "中国铁路",
+    "operator": "中国铁路济南局集团有限公司",
+    "ref": "1517",
+    "route": "railway",
+    "type": "route"
+  }
+},
+{
+  "type": "relation",
+  "id": 18635763,
+  "tags": {
+    "name": "海青疏解线",
+    "network": "中国铁路",
+    "ref": "1533",
+    "route": "railway",
+    "type": "route"
+  }
+},
+{
+  "type": "relation",
+  "id": 18663745,
+  "tags": {
+    "from": "淄川",
+    "name": "淄洪线",
+    "network": "中国铁路",
+    "ref": "0511",
+    "route": "railway",
+    "to": "洪山",
+    "type": "route"
+  }
+},
+{
+  "type": "relation",
+  "id": 18663845,
+  "tags": {
+    "from": "博山",
+    "name": "博八线",
+    "network": "中国铁路",
+    "ref": "0509",
+    "route": "railway",
+    "to": "八陡",
+    "type": "route"
+  }
+},
+{
+  "type": "relation",
+  "id": 20517426,
+  "tags": {
+    "int_name": "Ma'anshannan",
+    "name": "马鞍山南",
+    "name:en": "Ma'anshan South",
+    "name:ja": "馬鞍山南",
+    "name:ko": "마안산남",
+    "name:vi": "Mã An Sơn Nam",
+    "name:zh-Bopo": "ㄇㄚˇ ㄢ ㄕㄢ ㄋㄢˊ",
+    "name:zh-Hans": "马鞍山南",
+    "name:zh-Hant": "馬鞍山南",
+    "name:zh-Latn-pinyin": "Mǎ'ānshān Nán",
+    "name:zh-Latn-wadegile": "Ma³-an¹-shan¹ Nan²",
+    "network": "中国铁路",
+    "public_transport": "stop_area",
+    "type": "public_transport"
+  }
+},
+{
+  "type": "relation",
+  "id": 20814276,
+  "tags": {
+    "from": "张家界西",
+    "name": "张沙联络线",
+    "network": "中国铁路",
+    "operator": "中国铁路",
+    "operator:en": "China Railway",
+    "operator:wikidata": "Q1073489",
+    "operator:zh": "中国铁路",
+    "ref": "6725",
+    "route": "railway",
+    "to": "沙堤线路所",
+    "type": "route"
+  }
+},
+{
+  "type": "relation",
+  "id": 20823539,
+  "tags": {
+    "from": "桐庐东",
+    "name": "桐庐联络线",
+    "network": "中国铁路",
+    "operator": "中国铁路",
+    "operator:en": "China Railway",
+    "operator:wikidata": "Q1073489",
+    "operator:zh": "中国铁路",
+    "ref": "7616",
+    "route": "railway",
+    "to": "桐庐",
+    "type": "route"
+  }
+},
+{
+  "type": "relation",
+  "id": 21084025,
+  "tags": {
+    "name": "江北机场",
+    "network": "中国铁路",
+    "operator": "中国铁路成都局集团",
+    "public_transport": "stop_area",
+    "type": "public_transport"
+  }
+},
+{
+  "type": "relation",
+  "id": 21358687,
+  "tags": {
+    "name": "源潭",
+    "name:zh": "源潭",
+    "network": "中国铁路",
+    "operator": "中国铁路",
+    "operator:en": "China Railway",
+    "operator:wikidata": "Q1073489",
+    "public_transport": "stop_area",
+    "type": "public_transport"
+  }
+},
+{
+  "type": "relation",
+  "id": 21912379,
+  "tags": {
+    "name": "融水",
+    "network": "中国铁路",
+    "public_transport": "stop_area",
+    "type": "public_transport"
+  }
+},
+{
+  "type": "relation",
+  "id": 21912380,
+  "tags": {
+    "name": "罗城",
+    "network": "中国铁路",
+    "public_transport": "stop_area",
+    "type": "public_transport"
+  }
+},
+{
+  "type": "relation",
+  "id": 21912381,
+  "tags": {
+    "name": "贵港",
+    "name:zh": "贵港",
+    "network": "中国铁路",
+    "public_transport": "stop_area",
+    "type": "public_transport"
+  }
+},
+{
+  "type": "relation",
+  "id": 21912382,
+  "tags": {
+    "name": "兴业",
+    "name:zh": "兴业",
+    "network": "中国铁路",
+    "public_transport": "stop_area",
+    "type": "public_transport"
+  }
+},
+{
+  "type": "relation",
+  "id": 21912383,
+  "tags": {
+    "name": "陆川",
+    "name:zh": "陆川",
+    "network": "中国铁路",
+    "public_transport": "stop_area",
+    "type": "public_transport"
+  }
+},
+{
+  "type": "relation",
+  "id": 21912384,
+  "tags": {
+    "name": "文地",
+    "name:zh": "文地",
+    "network": "中国铁路",
+    "public_transport": "stop_area",
+    "type": "public_transport"
+  }
+},
+{
+  "type": "relation",
+  "id": 21912385,
+  "tags": {
+    "name": "湛江",
+    "name:zh": "湛江",
+    "network": "中国铁路",
+    "public_transport": "stop_area",
+    "type": "public_transport"
+  }
+},
+{
+  "type": "relation",
+  "id": 21994080,
+  "tags": {
+    "name": "南部",
+    "network": "中国铁路",
+    "public_transport": "stop_area",
+    "type": "public_transport"
+  }
+},
+{
+  "type": "relation",
+  "id": 22067996,
+  "tags": {
+    "name": "融安",
+    "network": "中国铁路",
+    "public_transport": "stop_area",
+    "type": "public_transport"
+  }
+},
+{
+  "type": "relation",
+  "id": 22067997,
+  "tags": {
+    "name": "怀化",
+    "name:zh": "怀化",
+    "network": "中国铁路",
+    "public_transport": "stop_area",
+    "type": "public_transport"
+  }
+},
+{
+  "type": "relation",
+  "id": 22067998,
+  "tags": {
+    "name": "靖州",
+    "name:zh": "靖州",
+    "network": "中国铁路",
+    "public_transport": "stop_area",
+    "type": "public_transport"
+  }
+},
+{
+  "type": "relation",
+  "id": 22074591,
+  "tags": {
+    "departures": "21:39",
+    "duration": "10:51",
+    "fee": "yes",
+    "from": "湛江",
+    "name": "V1231/V1234：湛江 -> 深圳东",
+    "network": "中国铁路",
+    "old_ref": "1234;1231;K1234;K1231",
+    "public_transport:version": "2",
+    "ref": "V1234;V1231",
+    "reservation": "required",
+    "route": "train",
+    "start_date": "2026-11-25",
+    "to": "深圳东",
+    "type": "route",
+    "wikidata": "Q65056205",
+    "wikimedia_commons": "Category:K1232/1233 & K1234/1231 Shenzhen-Zhanjiang Train",
+    "wikipedia": "zh:K1232/1233、K1234/1231次列车"
+  }
+},
+{
+  "type": "relation",
+  "id": 22074592,
+  "tags": {
+    "name": "茂名西",
+    "network": "中国铁路",
+    "public_transport": "stop_area",
+    "type": "public_transport"
+  }
+},
+{
+  "type": "relation",
+  "id": 22074593,
+  "tags": {
+    "name": "化州",
+    "network": "中国铁路",
+    "public_transport": "stop_area",
+    "type": "public_transport"
+  }
+},
+{
+  "type": "relation",
+  "id": 22074801,
+  "tags": {
+    "departures": "19:11",
+    "duration": "10:51",
+    "fee": "yes",
+    "from": "深圳东",
+    "name": "V1232/V1233：深圳东 -> 湛江",
+    "network": "中国铁路",
+    "old_ref": "1232;1233;K1232;K1233",
+    "public_transport:version": "2",
+    "ref": "V1232;V1233",
+    "reservation": "required",
+    "route": "train",
+    "start_date": "2026-11-25",
+    "to": "湛江",
+    "type": "route",
+    "wikidata": "Q65056205",
+    "wikimedia_commons": "Category:K1232/1233 & K1234/1231 Shenzhen-Zhanjiang Train",
+    "wikipedia": "zh:K1232/1233、K1234/1231次列车"
+  }
+}
+
+  ]
+}
