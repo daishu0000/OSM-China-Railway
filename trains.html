@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="浏览 OpenStreetMap 关系 21784096 下的车次及其标签。">
+  <title>国铁车次列表</title>
+  <link rel="stylesheet" href="./style.css">
+  <script src="./app.js" defer></script>
+</head>
+<body>
+  <header>
+    <div class="wrap">
+      <p class="source">OpenStreetMap 数据快照</p>
+      <h1>国铁车次列表</h1>
+      <p>数据来源 <a href="https://www.openstreetmap.org/relation/21784096">OSM 关系 21784096</a></p>
+      <nav class="site-nav" aria-label="页面导航">
+        <a href="./index.html">线路列表</a>
+        <a href="./trains.html" aria-current="page">车次列表</a>
+      </nav>
+    </div>
+  </header>
+  <main class="wrap">
+    <section aria-label="铁路车次">
+      <div class="toolbar">
+        <label for="search">搜索车次</label>
+        <input id="search" type="search" placeholder="车次编号、名称、关系 ID 或任意标签" disabled>
+        <label for="train-view">视图</label>
+        <select id="train-view" disabled>
+          <option value="compact" selected>简明表格</option>
+          <option value="all">全部标签</option>
+        </select>
+        <p id="status" role="status">正在读取数据快照…</p>
+      </div>
+      <details class="tag-filter" id="tag-filter" hidden>
+        <summary>标签显示 <span id="tag-count"></span></summary>
+        <div class="tag-actions">
+          <button id="hide-multilingual" type="button">隐藏多语言名称</button>
+          <button id="show-all-tags" type="button">显示全部标签</button>
+        </div>
+        <p>勾选要显示的标签。搜索仍会匹配所有标签。</p>
+        <div id="tag-options" role="group" aria-label="选择要显示的标签"></div>
+      </details>
+      <div class="table-scroll" tabindex="0" role="region" aria-label="中国铁路车次表格">
+        <table>
+          <thead>
+            <tr id="compact-heading" class="train-heading">
+              <th scope="col"><button type="button" data-sort-tag="name" disabled>名称</button></th>
+              <th scope="col" aria-sort="ascending"><button type="button" data-sort-tag="ref" disabled>车次编号</button></th>
+              <th scope="col"><button type="button" data-sort-tag="from" disabled>始发站</button></th>
+              <th scope="col"><button type="button" data-sort-tag="to" disabled>终到站</button></th>
+              <th scope="col"><button type="button" data-sort-tag="opening_hours" disabled>运行时间</button></th>
+            </tr>
+            <tr id="all-tags-heading" hidden><th scope="col">关系 ID</th><th scope="col">名称与编号</th><th scope="col">标签</th></tr>
+          </thead>
+          <tbody id="rows"></tbody>
+        </table>
+      </div>
+      <nav id="pagination" aria-label="分页" hidden>
+        <button id="previous" type="button">上一页</button>
+        <span id="page"></span>
+        <button id="next" type="button">下一页</button>
+      </nav>
+    </section>
+    <footer>
+      <span id="snapshot"></span>
+      <a href="./train-relations.json" download>下载 JSON</a>
+      <a href="https://www.openstreetmap.org/copyright">© OpenStreetMap 贡献者 · ODbL</a>
+    </footer>
+  </main>
+</body>
+</html>

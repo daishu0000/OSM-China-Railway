@@ -2,6 +2,8 @@
 
 静态网页展示 OpenStreetMap 中所有 `network=中国铁路` 的关系。可以按关系 ID、名称或任意标签搜索，点击关系 ID 可打开对应的 OSM 页面。
 
+[车次列表](./trains.html)展示 OSM 关系 21784096 的直接成员关系，可按车次编号、名称、关系 ID 或任意标签搜索。
+
 ## 本地预览
 
 在此目录运行 `python -m http.server 8000`，打开 [本地预览](http://localhost:8000/)。
@@ -23,3 +25,12 @@ out tags;
 `out tags` 返回关系 ID 和全部标签。网站在每次访问时读取随站点发布的同一份快照，数据时间取自响应的 `osm3s.timestamp_osm_base`。
 
 数据由 [OpenStreetMap 贡献者](https://www.openstreetmap.org/copyright) 提供，采用 ODbL 授权。
+
+车次页面读取随站点发布的 `train-relations.json`。更新车次快照时，使用同一 Overpass 实例运行以下查询并将结果保存到该文件。查询只输出直接成员关系的 ID 和标签。
+
+```overpass
+[out:json][timeout:60];
+relation(21784096);
+relation(r);
+out tags;
+```

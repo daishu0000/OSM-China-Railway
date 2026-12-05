@@ -1,5 +1,6 @@
 :root {
   color-scheme: light;
+  scrollbar-gutter: stable;
   font-family: system-ui, "Microsoft YaHei", sans-serif;
   color: #172737;
   background: #f2f5f7;
@@ -10,13 +11,16 @@ body { margin: 0; }
 .wrap { width: min(1160px, calc(100% - 2rem)); margin-inline: auto; }
 header { background: #142f43; color: #fff; border-bottom: 5px solid #26ad9b; padding: 2.75rem 0 2.25rem; }
 header p { margin: 0; color: #d3e5ef; }
+header a { color: #a3eee0; }
+.site-nav { justify-content: flex-start; flex-wrap: wrap; }
+.site-nav [aria-current="page"] { color: #fff; font-weight: 650; }
 .source { font-size: .875rem; }
 h1 { margin: .55rem 0 .75rem; font-size: clamp(1.8rem, 5vw, 3.25rem); line-height: 1.15; }
 code { color: #a3eee0; }
 main { padding-block: 1.5rem; }
 .toolbar { display: flex; align-items: center; gap: .75rem; flex-wrap: wrap; margin-bottom: 1rem; }
 label { font-weight: 650; }
-input, button { font: inherit; border: 1px solid #9baebd; border-radius: .5rem; background: white; color: inherit; padding: .6rem .8rem; }
+input, button, select { font: inherit; border: 1px solid #9baebd; border-radius: .5rem; background: white; color: inherit; padding: .6rem .8rem; }
 #search { width: min(100%, 22rem); }
 button:not(:disabled) { cursor: pointer; }
 button:disabled { opacity: .5; }
@@ -35,6 +39,27 @@ th { background: #e0ebf1; font-size: .875rem; }
 td { border-top: 1px solid #dbe4ea; }
 th:first-child { width: 8rem; }
 th:nth-child(2) { width: 24%; }
+table:has(> thead > .train-heading:not([hidden])) {
+  table-layout: fixed;
+  min-width: 44rem;
+}
+.train-heading th:nth-child(1) { width: 30%; }
+.train-heading th:nth-child(2) { width: 15%; }
+.train-heading th:nth-child(3),
+.train-heading th:nth-child(4) { width: 15%; }
+.train-heading th:nth-child(5) { width: 25%; }
+table:has(> thead > .train-heading:not([hidden])) td { overflow-wrap: anywhere; }
+.train-heading th button {
+  padding: 0;
+  border: 0;
+  background: transparent;
+  font-weight: inherit;
+  text-align: left;
+  white-space: nowrap;
+}
+.train-heading th button::after { content: ""; display: inline-block; width: 1em; margin-left: .25em; }
+.train-heading th[aria-sort="ascending"] button::after { content: "▲" / ""; }
+.train-heading th[aria-sort="descending"] button::after { content: "▼" / ""; }
 tbody tr:nth-child(even) { background: #f7fafb; }
 a { color: #126370; text-underline-offset: .18em; }
 .ref { color: #43576a; margin-top: .3rem; }

@@ -1,3 +1,4 @@
+const snapshotUrl = document.querySelector('footer a[download]').getAttribute('href');
 const search = document.querySelector('#search');
 const status = document.querySelector('#status');
 const rows = document.querySelector('#rows');
@@ -10,6 +11,12 @@ const tagCount = document.querySelector('#tag-count');
 const tagOptions = document.querySelector('#tag-options');
 const hideMultilingual = document.querySelector('#hide-multilingual');
 const showAllTags = document.querySelector('#show-all-tags');
+const trainView = document.querySelector('#train-view');
+const compactHeading = document.querySelector('#compact-heading');
+const allTagsHeading = document.querySelector('#all-tags-heading');
+const sortButtons = [...document.querySelectorAll('[data-sort-tag]')];
+const columns = sortButtons.map(button => button.dataset.sortTag);
+const tagCollator = new Intl.Collator('zh-CN', { numeric: true, sensitivity: 'base' });
 const hiddenTags = new Set();
 const tagCheckboxes = new Map();
 const pageSize = 40;
@@ -17,6 +24,9 @@ let relations = [];
 let matches = [];
 let page = 0;
 let multilingualNameKeys = [];
+let sortTag = 'ref';
+let sortAscending = true;
+let compactView = Boolean(trainView);
 
 function isMultilingualName(key) {
   if (key === 'int_name') return true;
@@ -48,11 +58,11 @@ function setupTagFilter() {
     label.append(checkbox, key);
     tagOptions.append(label);
   }
-  tagFilter.hidden = keys.length === 0;
+  tagFilter.hidden = compactView || keys.length === 0;
   updateTagFilter();
 }
 
-hideMultilingual.addEventListener('click', () => {
+hideMultilingual?.addEventListener('click', () => {
   for (const key of multilingualNameKeys) {
     hiddenTags.add(key);
     tagCheckboxes.get(key).checked = false;
@@ -60,7 +70,7 @@ hideMultilingual.addEventListener('click', () => {
   updateTagFilter();
 });
 
-showAllTags.addEventListener('click', () => {
+showAllTags?.addEventListener('click', () => {
   hiddenTags.clear();
   for (const checkbox of tagCheckboxes.values()) checkbox.checked = true;
   updateTagFilter();
@@ -70,6 +80,20 @@ function makeRow({ id, tags }) {
   const row = document.createElement('tr');
   const osmLink = document.createElement('a');
   osmLink.href = `https://www.openstreetmap.org/relation/${id}`;
+  if (compactView) {
+    for (const key of columns) {
+      const cell = row.insertCell();
+      if (key === 'ref') {
+        osmLink.textContent = tags.ref || '—';
+        osmLink.setAttribute('aria-label', tags.ref ? `在 OpenStreetMap 查看车次 ${tags.ref}` : `在 OpenStreetMap 查看关系 ${id}`);
+        cell.append(osmLink);
+      } else {
+        cell.textContent = tags[key] || '—';
+      }
+    }
+    return row;
+  }
+
   osmLink.textContent = id;
   row.insertCell().append(osmLink);
 
@@ -107,7 +131,7 @@ function render() {
   rows.replaceChildren(...matches.slice(start, end).map(makeRow));
   if (!matches.length) {
     const cell = rows.insertRow().insertCell();
-    cell.colSpan = 3;
+    cell.colSpan = compactView ? columns.length : 3;
     cell.textContent = '没有匹配的关系。';
   }
   status.textContent = matches.length
@@ -119,12 +143,50 @@ function render() {
   pageLabel.textContent = `第 ${page + 1} / ${totalPages} 页`;
 }
 
-search.addEventListener('input', () => {
+function filterRelations() {
   const terms = search.value.trim().toLowerCase().split(/\s+/).filter(Boolean);
   matches = relations.filter(({ index }) => terms.every(term => index.includes(term)));
   page = 0;
   render();
+}
+
+search.addEventListener('input', filterRelations);
+
+trainView?.addEventListener('change', () => {
+  compactView = trainView.value === 'compact';
+  compactHeading.hidden = !compactView;
+  allTagsHeading.hidden = compactView;
+  tagFilter.hidden = compactView || tagCheckboxes.size === 0;
+  render();
 });
+
+function sortRelations() {
+  relations.sort((a, b) => {
+    const left = a.tags[sortTag] || '';
+    const right = b.tags[sortTag] || '';
+    if (!left || !right) return Number(!left) - Number(!right) || a.id - b.id;
+    const order = tagCollator.compare(left, right);
+    return (sortAscending ? order : -order) || a.id - b.id;
+  });
+
+  for (const button of sortButtons) {
+    const heading = button.closest('th');
+    if (button.dataset.sortTag === sortTag) {
+      heading.setAttribute('aria-sort', sortAscending ? 'ascending' : 'descending');
+    } else {
+      heading.removeAttribute('aria-sort');
+    }
+  }
+  filterRelations();
+}
+
+for (const button of sortButtons) {
+  button.addEventListener('click', () => {
+    sortAscending = button.dataset.sortTag !== sortTag || !sortAscending;
+    sortTag = button.dataset.sortTag;
+    sortRelations();
+  });
+}
 
 previous.addEventListener('click', () => {
   page -= 1;
@@ -137,13 +199,14 @@ next.addEventListener('click', () => {
 
 async function loadSnapshot() {
   try {
-    const response = await fetch('./relations.json');
+    const response = await fetch(snapshotUrl);
     if (!response.ok) throw new Error(`HTTP ${response.status}`);
     const data = await response.json();
     if (data.remark || !Array.isArray(data.elements)) throw new Error('无效的数据快照');
     relations = data.elements.sort((a, b) => a.id - b.id).map(relation => ({
       ...relation,
-      index: [relation.id, ...Object.entries(relation.tags).flatMap(
+      tags: relation.tags ?? {},
+      index: [relation.id, ...Object.entries(relation.tags ?? {}).flatMap(
         ([key, value]) => [key, value, `${key}=${value}`]
       )].join('\n').toLowerCase(),
     }));
@@ -159,8 +222,13 @@ async function loadSnapshot() {
     matches = relations;
     search.disabled = false;
     setupTagFilter();
+    if (sortButtons.length) {
+      trainView.disabled = false;
+      for (const button of sortButtons) button.disabled = false;
+      sortRelations();
+    }
   } catch (error) {
-    status.textContent = '无法读取数据快照。请通过静态服务器打开本页，并确认 relations.json 存在。';
+    status.textContent = `无法读取数据快照。请通过静态服务器打开本页，并确认 ${snapshotUrl} 存在。`;
     console.error(error);
   }
 }
