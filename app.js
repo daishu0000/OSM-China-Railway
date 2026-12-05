@@ -12,6 +12,8 @@ const tagOptions = document.querySelector('#tag-options');
 const hideMultilingual = document.querySelector('#hide-multilingual');
 const showAllTags = document.querySelector('#show-all-tags');
 const tableView = document.querySelector('#table-view');
+const osmIssueFilter = document.querySelector('#osm-issues');
+const issueSort = document.querySelector('#issue-sort');
 const compactHeading = document.querySelector('#compact-heading');
 const allTagsHeading = document.querySelector('#all-tags-heading');
 const sortButtons = [...document.querySelectorAll('[data-sort-tag]')];
@@ -76,7 +78,19 @@ showAllTags?.addEventListener('click', () => {
   updateTagFilter();
 });
 
-function makeRow({ id, tags }) {
+function appendIssues(cell, issues) {
+  if (!issues.length) return;
+  const list = document.createElement('ul');
+  list.className = 'osm-issues';
+  for (const { text } of issues) {
+    const item = document.createElement('li');
+    item.textContent = text;
+    list.append(item);
+  }
+  cell.append(list);
+}
+
+function makeRow({ id, tags, issues = [] }) {
   const row = document.createElement('tr');
   const osmLink = document.createElement('a');
   osmLink.href = `https://www.openstreetmap.org/relation/${id}`;
@@ -90,6 +104,7 @@ function makeRow({ id, tags }) {
       } else {
         cell.textContent = tags[key] || '—';
       }
+      appendIssues(cell, issues.filter(issue => issue.key === key));
     }
     return row;
   }
@@ -108,6 +123,7 @@ function makeRow({ id, tags }) {
     ref.textContent = tags.ref;
     nameCell.append(ref);
   }
+  appendIssues(nameCell, issues);
 
   const list = document.createElement('dl');
   for (const [key, value] of Object.entries(tags).sort(([a], [b]) => a.localeCompare(b))) {
@@ -137,6 +153,9 @@ function render() {
   status.textContent = matches.length
     ? `匹配 ${matches.length} 条，共 ${relations.length} 条 · 显示 ${start + 1}–${end} 条`
     : `匹配 0 条，共 ${relations.length} 条`;
+  if (osmIssueFilter) {
+    status.textContent += ` · 含疑点 ${matches.filter(({ issues }) => issues.length).length} 条`;
+  }
   pagination.hidden = totalPages <= 1;
   previous.disabled = page === 0;
   next.disabled = page + 1 >= totalPages;
@@ -145,12 +164,16 @@ function render() {
 
 function filterRelations() {
   const terms = search.value.trim().toLowerCase().split(/\s+/).filter(Boolean);
-  matches = relations.filter(({ index }) => terms.every(term => index.includes(term)));
+  const issueType = osmIssueFilter?.value;
+  matches = relations.filter(({ index, issues }) => terms.every(term => index.includes(term))
+    && (!issueType || issues.some(issue => issueType === 'any' || issue.type === issueType)));
   page = 0;
   render();
 }
 
 search.addEventListener('input', filterRelations);
+osmIssueFilter?.addEventListener('change', filterRelations);
+issueSort?.addEventListener('change', sortRelations);
 
 tableView.addEventListener('change', () => {
   compactView = tableView.value === 'compact';
@@ -162,6 +185,9 @@ tableView.addEventListener('change', () => {
 
 function sortRelations() {
   relations.sort((a, b) => {
+    if (issueSort?.checked && Boolean(a.issues.length) !== Boolean(b.issues.length)) {
+      return a.issues.length ? -1 : 1;
+    }
     const left = a.tags[sortTag] || '';
     const right = b.tags[sortTag] || '';
     if (!left || !right) return Number(!left) - Number(!right) || a.id - b.id;
@@ -210,6 +236,11 @@ async function loadSnapshot() {
         ([key, value]) => [key, value, `${key}=${value}`]
       )].join('\n').toLowerCase(),
     }));
+    if (osmIssueFilter) {
+      relations = validateTrainRelations(relations);
+      osmIssueFilter.disabled = false;
+      issueSort.disabled = false;
+    }
     const timestamp = data.osm3s?.timestamp_osm_base;
     if (timestamp) {
       const date = new Intl.DateTimeFormat('zh-CN', {

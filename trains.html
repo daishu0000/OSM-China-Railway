@@ -6,6 +6,7 @@
   <meta name="description" content="浏览 OpenStreetMap 关系 21784096 下的车次及其标签。">
   <title>国铁车次列表</title>
   <link rel="stylesheet" href="./style.css">
+  <script src="./train-validation.js" defer></script>
   <script src="./app.js" defer></script>
 </head>
 <body>
@@ -30,6 +31,15 @@
           <option value="compact" selected>简明表格</option>
           <option value="all">全部标签</option>
         </select>
+        <label for="osm-issues">OSM 疑点</label>
+        <select id="osm-issues" disabled>
+          <option value="">所有车次</option>
+          <option value="any">仅看有疑点的车次</option>
+          <option value="duplicate">ref 重复</option>
+          <option value="endpoints">起终点不符</option>
+          <option value="number">车次编号不符</option>
+        </select>
+        <label class="issue-sort"><input id="issue-sort" type="checkbox" disabled> 疑点优先</label>
         <p id="status" role="status">正在读取数据快照…</p>
       </div>
       <details class="tag-filter" id="tag-filter" hidden>

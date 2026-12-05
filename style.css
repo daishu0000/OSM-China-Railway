@@ -20,6 +20,8 @@ code { color: #a3eee0; }
 main { padding-block: 1.5rem; }
 .toolbar { display: flex; align-items: center; gap: .75rem; flex-wrap: wrap; margin-bottom: 1rem; }
 label { font-weight: 650; }
+.issue-sort { display: inline-flex; align-items: center; gap: .35rem; }
+.issue-sort input { margin: 0; accent-color: #087b75; }
 input, button, select { font: inherit; border: 1px solid #9baebd; border-radius: .5rem; background: white; color: inherit; padding: .6rem .8rem; }
 #search { width: min(100%, 22rem); }
 button:not(:disabled) { cursor: pointer; }
@@ -68,6 +70,17 @@ table:has(> thead > #compact-heading:not([hidden])) td { overflow-wrap: anywhere
 tbody tr:nth-child(even) { background: #f7fafb; }
 a { color: #126370; text-underline-offset: .18em; }
 .ref { color: #43576a; margin-top: .3rem; }
+.osm-issues {
+  margin: .4rem 0 0;
+  padding: .35rem .5rem .35rem 1.45rem;
+  border-inline-start: 3px solid #bb6816;
+  border-radius: .25rem;
+  background: #fff2dc;
+  color: #6f350a;
+  font-size: .82rem;
+  overflow-wrap: anywhere;
+}
+.osm-issues li + li { margin-top: .25rem; }
 dl { display: flex; flex-wrap: wrap; gap: .4rem; margin: 0; }
 dl div { max-width: 100%; padding: .22rem .5rem; border-radius: .35rem; background: #eaf1f4; overflow-wrap: anywhere; font-size: .875rem; }
 dt, dd { display: inline; margin: 0; }
