@@ -42,3 +42,13 @@ relation(21784096);
 relation(r);
 out tags;
 ```
+
+## 许可证
+
+本项目的源代码和项目文档采用 [MIT 许可证](./LICENSE)。`relations.json` 和 `train-relations.json` 中的 OpenStreetMap 数据归属 OpenStreetMap 贡献者，并按 ODbL 授权。 [OpenStreetMap 版权与许可](https://www.openstreetmap.org/copyright)
+
+## 免责声明
+
+本站展示的线路和车次来源于 OpenStreetMap 数据快照，仅供参考。数据可能存在遗漏、错误或更新滞后。铁路运营、车次时刻、购票和出行安排请以铁路运营方公布的信息为准。
+
+项目按现状提供，维护者不对数据的准确性、完整性或时效性作出保证。在适用法律允许的范围内，维护者不对因使用本站或依赖其所展示的信息而产生的损失承担责任。
